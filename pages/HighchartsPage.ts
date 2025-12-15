@@ -36,11 +36,11 @@ export class HighchartsPage {
         await this.lineChartsButton.click();
     }
 
-    async clickLineChartLink() {
-        await this.lineChart.click();
-    }
+    // async clickLineChartLink() {
+    //     await this.lineChart.click();
+    // }
 
-    async waitForChartTitle() {
-        await this.chartTitle.waitFor({ state: "visible" });
-    }
+//     async waitForChartTitle() {
+//         await this.chartTitle.waitFor({ state: "visible" });
+//     }
 }
