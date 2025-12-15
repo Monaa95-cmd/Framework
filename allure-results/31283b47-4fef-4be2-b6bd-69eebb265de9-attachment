@@ -1,0 +1,1948 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - heading "This site uses cookies 🍪" [level=2] [ref=e3]
+    - paragraph [ref=e4]:
+      - text: Yeah, we know… nobody likes them. But they help us keep things running, personalize stuff, and figure out what actually works. Check our
+      - link "Cookie Policy" [ref=e5] [cursor=pointer]:
+        - /url: "#cookiePolicyModal"
+      - text: if you want the details.
+    - generic [ref=e6]:
+      - button "Reject all" [ref=e7] [cursor=pointer]:
+        - generic [ref=e8]: Reject all
+        - img [ref=e9]
+      - button "Accept all" [ref=e11] [cursor=pointer]:
+        - generic [ref=e12]:
+          - text: Accept all
+          - img [ref=e13]
+  - link "Skip to content" [ref=e15] [cursor=pointer]:
+    - /url: "#wp--skip-link--target"
+  - generic [ref=e16]:
+    - banner [ref=e18]:
+      - link "New Grid Pro 50% off through 2025 Close notification" [ref=e19] [cursor=pointer]:
+        - /url: https://www.highcharts.com/products/grid/
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - generic [ref=e23]:
+              - generic [ref=e24]:
+                - generic [ref=e25]: New
+                - generic [ref=e26]: Grid Pro
+              - generic [ref=e27]: 50% off through 2025
+            - generic:
+              - generic:
+                - generic:
+                  - generic: New
+                  - generic: React
+                - generic: Our improved React integration
+            - generic:
+              - generic:
+                - generic:
+                  - generic: New
+                  - generic: Highcharts on Discord
+                - generic: Join our server
+          - button "Close notification" [ref=e28]:
+            - img [ref=e30]
+      - navigation [ref=e33]:
+        - generic [ref=e35] [cursor=pointer]: Skip to content
+        - link "Highcharts" [ref=e36] [cursor=pointer]:
+          - /url: /
+          - img "Highcharts" [ref=e37]
+        - list [ref=e60]:
+          - listitem [ref=e61]:
+            - link "Products" [ref=e62] [cursor=pointer]:
+              - /url: /products/
+              - generic [ref=e63]: Products
+          - listitem [ref=e64]:
+            - link "Demos" [ref=e65] [cursor=pointer]:
+              - /url: /demo
+              - generic [ref=e66]: Demos
+          - listitem [ref=e67]:
+            - link "Support" [ref=e68] [cursor=pointer]:
+              - /url: /support/
+              - generic [ref=e69]: Support
+          - listitem [ref=e70]:
+            - link "Resources" [ref=e71] [cursor=pointer]:
+              - /url: /resources/
+              - generic [ref=e72]: Resources
+          - listitem [ref=e73]:
+            - link "Pricing" [ref=e74] [cursor=pointer]:
+              - /url: https://shop.highcharts.com/
+              - generic [ref=e75]: Pricing
+          - listitem [ref=e76]:
+            - link "Blog" [ref=e77] [cursor=pointer]:
+              - /url: /blog/home/
+              - generic [ref=e78]: Blog
+        - generic [ref=e79]:
+          - link "Highcharts GPT" [ref=e80] [cursor=pointer]:
+            - /url: /chat/gpt/
+            - generic [ref=e81]:
+              - generic [ref=e82]: Highcharts GPT
+              - img [ref=e83]
+          - button "Search" [ref=e85] [cursor=pointer]:
+            - img [ref=e87]
+          - button "Preferences" [ref=e89] [cursor=pointer]:
+            - img [ref=e91]
+          - link "Login" [ref=e93] [cursor=pointer]:
+            - /url: https://shop.highcharts.com/
+            - img [ref=e95]
+          - link "Get started" [ref=e97] [cursor=pointer]:
+            - /url: /download/
+            - generic [ref=e98]:
+              - img [ref=e99]
+              - text: Get started
+      - list [ref=e102]:
+        - listitem [ref=e103]:
+          - link "Core" [ref=e104] [cursor=pointer]:
+            - /url: /products/highcharts/
+            - img [ref=e107]
+            - generic [ref=e117]: Core
+        - listitem [ref=e118]:
+          - link "Gantt" [ref=e119] [cursor=pointer]:
+            - /url: /products/gantt/
+            - img [ref=e122]
+            - generic [ref=e130]: Gantt
+        - listitem [ref=e131]:
+          - link "Maps" [ref=e132] [cursor=pointer]:
+            - /url: /products/maps/
+            - img [ref=e135]
+            - generic [ref=e142]: Maps
+        - listitem [ref=e143]:
+          - link "Stock" [ref=e144] [cursor=pointer]:
+            - /url: /products/stock/
+            - img [ref=e147]
+            - generic [ref=e151]: Stock
+        - listitem [ref=e152]:
+          - link "Grid New" [ref=e153] [cursor=pointer]:
+            - /url: /products/grid/
+            - img [ref=e156]
+            - generic [ref=e159]:
+              - text: Grid
+              - generic [ref=e160]: New
+        - listitem [ref=e161]:
+          - link "Editor" [ref=e162] [cursor=pointer]:
+            - /url: /products/highcharts-editor/
+            - img [ref=e165]
+            - generic [ref=e174]: Editor
+        - listitem [ref=e175]:
+          - link "Dashboards" [ref=e176] [cursor=pointer]:
+            - /url: /products/dashboards/
+            - img [ref=e179]
+            - generic [ref=e192]: Dashboards
+        - listitem [ref=e193]:
+          - link "Morningstar" [ref=e194] [cursor=pointer]:
+            - /url: /products/morningstar-data/
+            - img [ref=e197]
+            - generic [ref=e200]: Morningstar
+    - main [ref=e201]:
+      - generic [ref=e202]:
+        - generic [ref=e205]:
+          - generic [ref=e206]:
+            - generic [ref=e207]:
+              - generic [ref=e209]:
+                - img "Morningstar" [ref=e214]
+                - generic [ref=e215]:
+                  - generic [ref=e216]:
+                    - paragraph [ref=e217]: Connect To Morningstar
+                    - generic [ref=e220]: New
+                  - paragraph [ref=e221]:
+                    - link "Use Morningstar data in stock charts" [ref=e222] [cursor=pointer]:
+                      - /url: /products/morningstar-data
+              - generic [ref=e223]:
+                - generic [ref=e224]:
+                  - paragraph [ref=e225]: additional product
+                  - heading "Highcharts® Stock" [level=1] [ref=e226]
+                - paragraph [ref=e228]: Create stock or general timeline charts for your web and mobile apps. Features sophisticated navigation for high-volume data, user annotations and over 40 built-in Technical Indicators. Based on Highcharts, the leading, battle-tested SVG-based charting tool, and leader in accessible charts.
+              - generic [ref=e229]:
+                - link "Try for Free" [ref=e231] [cursor=pointer]:
+                  - /url: /download
+                  - text: Try for Free
+                  - img [ref=e232]
+                - link "Buy Now" [ref=e235] [cursor=pointer]:
+                  - /url: https://shop.highcharts.com/configure-license
+                  - text: Buy Now
+                  - img [ref=e236]
+            - figure [ref=e239]:
+              - iframe [ref=e241]:
+                - generic [ref=f5e2]:
+                  - generic:
+                    - generic:
+                      - img
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img
+                    - generic:
+                      - img
+                      - generic: Playing in picture-in-picture
+                  - generic:
+                    - generic:
+                      - button "Play" [ref=f5e10] [cursor=pointer]:
+                        - img [ref=f5e11]
+                        - generic:
+                          - generic: Play
+                      - generic [ref=f5e14]:
+                        - generic [ref=f5e15]:
+                          - slider "Progress Bar" [ref=f5e16] [cursor=pointer]
+                          - generic:
+                            - generic:
+                              - generic: 00:00
+                          - generic [ref=f5e21]: 03:59
+                        - generic [ref=f5e24]:
+                          - button "Mute" [ref=f5e25] [cursor=pointer]:
+                            - img [ref=f5e26]
+                          - slider "Volume (use up/down arrow keys to change)"
+          - generic [ref=e244]:
+            - generic [ref=e245]:
+              - paragraph [ref=e246]: "It’s official: We love frameworks"
+              - paragraph [ref=e247]:
+                - text: Built, tested, and maintained by us, our official integrations make it easy to drop Highcharts into your framework apps.
+                - link "See all integrations" [ref=e248] [cursor=pointer]:
+                  - /url: /integrations/all/
+            - list [ref=e250]:
+              - listitem [ref=e251]:
+                - link "React" [ref=e253] [cursor=pointer]:
+                  - /url: /integrations/react
+                  - img [ref=e254]
+                  - text: React
+              - listitem [ref=e256]:
+                - link "TypeScript" [ref=e258] [cursor=pointer]:
+                  - /url: /integrations/typescript
+                  - img [ref=e259]
+                  - text: TypeScript
+              - listitem [ref=e262]:
+                - link "Angular" [ref=e264] [cursor=pointer]:
+                  - /url: /integrations/angular
+                  - img [ref=e265]
+                  - text: Angular
+              - listitem [ref=e269]:
+                - link "Vue" [ref=e271] [cursor=pointer]:
+                  - /url: /integrations/vue
+                  - img [ref=e272]
+                  - text: Vue
+              - listitem [ref=e276]:
+                - link "JavaScript" [ref=e278] [cursor=pointer]:
+                  - /url: /integrations/javascript
+                  - img [ref=e279]
+                  - text: JavaScript
+              - listitem [ref=e283]:
+                - link "Flutter" [ref=e285] [cursor=pointer]:
+                  - /url: /integrations/flutter
+                  - img [ref=e286]
+                  - text: Flutter
+              - listitem [ref=e291]:
+                - link "Node.js" [ref=e293] [cursor=pointer]:
+                  - /url: /integrations/nodejs
+                  - img [ref=e294]
+                  - text: Node.js
+              - listitem [ref=e297]:
+                - link "Python" [ref=e299] [cursor=pointer]:
+                  - /url: /integrations/python
+                  - img [ref=e300]
+                  - text: Python
+              - listitem [ref=e304]:
+                - link "Svelte" [ref=e306] [cursor=pointer]:
+                  - /url: /integrations/svelte
+                  - img [ref=e307]
+                  - text: Svelte
+        - generic [ref=e312]:
+          - generic [ref=e313]:
+            - heading "Popular Highcharts Stock Demos" [level=2] [ref=e314]
+            - paragraph [ref=e315]:
+              - link "Discover all demo" [ref=e316] [cursor=pointer]:
+                - /url: https://www.highcharts.com/demo/stock#highcharts-stock-demo-general
+          - generic [ref=e318]:
+            - generic [ref=e319]:
+              - iframe [ref=e321]:
+                - region "Chart. Highcharts interactive chart." [ref=f6e2]:
+                  - generic [ref=f6e3]:
+                    - heading "Chart" [level=6] [ref=f6e4]
+                    - generic [ref=f6e5]: Combination chart with 6 data series.
+                    - generic [ref=f6e6]: The chart has 2 X axes displaying Time, and navigator-x-axis.
+                    - generic [ref=f6e7]: The chart has 2 Y axes displaying values, and navigator-y-axis.
+                  - generic:
+                    - combobox "Zoom" [ref=f6e12] [cursor=pointer]:
+                      - option "Zoom" [disabled]
+                      - option "View 1 month"
+                      - option "View 3 months"
+                      - option "View 6 months"
+                      - option "View year to date"
+                      - option "View 1 year"
+                      - option "View all"
+                    - textbox "Select start date." [ref=f6e13] [cursor=pointer]
+                    - textbox "Select end date." [ref=f6e14] [cursor=pointer]
+                  - generic [ref=f6e15]:
+                    - img "Interactive chart" [ref=f6e16]:
+                      - generic [ref=f6e24]:
+                        - region "MSFT, series 1 of 6. Line with 2 data points. Y axis, values. X axis, Time." [ref=f6e28]:
+                          - img "Monday, Jul 14, 2014, 42.14. MSFT." [ref=f6e29]
+                        - region "AAPL, series 2 of 6. Line with 2 data points. Y axis, values. X axis, Time." [ref=f6e33]:
+                          - img "Monday, Jul 14, 2014, 24.11. AAPL." [ref=f6e34]
+                        - region "GOOG, series 3 of 6. Line with 2 data points. Y axis, values. X axis, Time." [ref=f6e38]:
+                          - img "Monday, Jul 14, 2014, 29.24. GOOG." [ref=f6e39]
+                        - region "Navigator 3, series 4 of 6 with 175 data points. Y axis, navigator-y-axis. X axis, navigator-x-axis." [ref=f6e42]:
+                          - img "Monday, Jul 14, 2014, 44.13. Navigator 3." [ref=f6e43]
+                          - img "Thursday, Aug 7, 12:00 PM, 43.53. Navigator 3." [ref=f6e44]
+                          - img "Thursday, Aug 28, 12:00 PM, 45.17. Navigator 3." [ref=f6e45]
+                          - img "Thursday, Sep 18, 12:00 PM, 46.71. Navigator 3." [ref=f6e46]
+                          - img "Thursday, Oct 9, 12:00 PM, 45.05. Navigator 3." [ref=f6e47]
+                          - img "Thursday, Oct 30, 12:00 PM, 46.45. Navigator 3." [ref=f6e48]
+                          - img "Thursday, Nov 20, 12:00 PM, 48.53. Navigator 3." [ref=f6e49]
+                          - img "Thursday, Dec 11, 12:00 PM, 47.43. Navigator 3." [ref=f6e50]
+                          - img "Thursday, Jan 1, 12:00 PM, 47.16. Navigator 3." [ref=f6e51]
+                          - img "Thursday, Jan 22, 12:00 PM, 45.04. Navigator 3." [ref=f6e52]
+                          - img "Thursday, Feb 12, 12:00 PM, 42.74. Navigator 3." [ref=f6e53]
+                          - img "Thursday, Mar 5, 12:00 PM, 43.01. Navigator 3." [ref=f6e54]
+                          - img "Thursday, Mar 26, 12:00 PM, 41.64. Navigator 3." [ref=f6e55]
+                          - img "Thursday, Apr 16, 12:00 PM, 42.46. Navigator 3." [ref=f6e56]
+                          - img "Thursday, May 7, 12:00 PM, 47.96. Navigator 3." [ref=f6e57]
+                          - img "Thursday, May 28, 12:00 PM, 47.11. Navigator 3." [ref=f6e58]
+                          - img "Thursday, Jun 18, 12:00 PM, 45.95. Navigator 3." [ref=f6e59]
+                          - img "Thursday, Jul 9, 12:00 PM, 44.97. Navigator 3." [ref=f6e60]
+                          - img "Thursday, Jul 30, 12:00 PM, 46.51. Navigator 3." [ref=f6e61]
+                          - img "Thursday, Aug 20, 12:00 PM, 45.12. Navigator 3." [ref=f6e62]
+                          - img "Thursday, Sep 10, 12:00 PM, 43.40. Navigator 3." [ref=f6e63]
+                          - img "Thursday, Oct 1, 12:00 PM, 45.04. Navigator 3." [ref=f6e64]
+                          - img "Thursday, Oct 22, 12:00 PM, 49.77. Navigator 3." [ref=f6e65]
+                          - img "Thursday, Nov 12, 12:00 PM, 53.82. Navigator 3." [ref=f6e66]
+                          - img "Thursday, Dec 3, 12:00 PM, 54.78. Navigator 3." [ref=f6e67]
+                          - img "Thursday, Dec 24, 12:00 PM, 55.56. Navigator 3." [ref=f6e68]
+                          - img "Thursday, Jan 14, 12:00 PM, 52.38. Navigator 3." [ref=f6e69]
+                          - img "Thursday, Feb 4, 12:00 PM, 51.53. Navigator 3." [ref=f6e70]
+                          - img "Thursday, Feb 25, 12:00 PM, 51.92. Navigator 3." [ref=f6e71]
+                          - img "Thursday, Mar 17, 12:00 PM, 53.29. Navigator 3." [ref=f6e72]
+                          - img "Thursday, Apr 7, 12:00 PM, 54.89. Navigator 3." [ref=f6e73]
+                          - img "Thursday, Apr 28, 12:00 PM, 52.06. Navigator 3." [ref=f6e74]
+                          - img "Thursday, May 19, 12:00 PM, 51.12. Navigator 3." [ref=f6e75]
+                          - img "Thursday, Jun 9, 12:00 PM, 51.41. Navigator 3." [ref=f6e76]
+                          - img "Thursday, Jun 30, 12:00 PM, 50.78. Navigator 3." [ref=f6e77]
+                          - img "Thursday, Jul 21, 12:00 PM, 54.98. Navigator 3." [ref=f6e78]
+                          - img "Thursday, Aug 11, 12:00 PM, 57.62. Navigator 3." [ref=f6e79]
+                          - img "Thursday, Sep 1, 12:00 PM, 57.67. Navigator 3." [ref=f6e80]
+                          - img "Thursday, Sep 22, 12:00 PM, 57.26. Navigator 3." [ref=f6e81]
+                          - img "Thursday, Oct 13, 12:00 PM, 57.59. Navigator 3." [ref=f6e82]
+                          - img "Thursday, Nov 3, 12:00 PM, 59.90. Navigator 3." [ref=f6e83]
+                          - img "Thursday, Nov 24, 12:00 PM, 60.07. Navigator 3." [ref=f6e84]
+                          - img "Thursday, Dec 15, 12:00 PM, 62.31. Navigator 3." [ref=f6e85]
+                          - img "Thursday, Jan 5, 12:00 PM, 62.70. Navigator 3." [ref=f6e86]
+                          - img "Thursday, Jan 26, 12:00 PM, 63.61. Navigator 3." [ref=f6e87]
+                          - img "Thursday, Feb 16, 12:00 PM, 64.25. Navigator 3." [ref=f6e88]
+                          - img "Thursday, Mar 9, 12:00 PM, 64.54. Navigator 3." [ref=f6e89]
+                          - img "Thursday, Mar 30, 12:00 PM, 65.31. Navigator 3." [ref=f6e90]
+                          - img "Thursday, Apr 20, 12:00 PM, 66.36. Navigator 3." [ref=f6e91]
+                          - img "Thursday, May 11, 12:00 PM, 68.70. Navigator 3." [ref=f6e92]
+                          - img "Thursday, Jun 1, 12:00 PM, 70.50. Navigator 3." [ref=f6e93]
+                          - img "Thursday, Jun 22, 12:00 PM, 70.01. Navigator 3." [ref=f6e94]
+                          - img "Thursday, Jul 13, 12:00 PM, 71.39. Navigator 3." [ref=f6e95]
+                          - img "Thursday, Aug 3, 12:00 PM, 72.80. Navigator 3." [ref=f6e96]
+                          - img "Thursday, Aug 24, 12:00 PM, 73.17. Navigator 3." [ref=f6e97]
+                          - img "Thursday, Sep 14, 12:00 PM, 74.59. Navigator 3." [ref=f6e98]
+                          - img "Thursday, Oct 5, 12:00 PM, 75.19. Navigator 3." [ref=f6e99]
+                          - img "Thursday, Oct 26, 12:00 PM, 80.46. Navigator 3." [ref=f6e100]
+                          - img "Thursday, Nov 16, 12:00 PM, 83.60. Navigator 3." [ref=f6e101]
+                          - img "Thursday, Dec 7, 12:00 PM, 84.02. Navigator 3." [ref=f6e102]
+                          - img "Thursday, Dec 28, 12:00 PM, 86.05. Navigator 3." [ref=f6e103]
+                          - img "Thursday, Jan 18, 12:00 PM, 90.17. Navigator 3." [ref=f6e104]
+                          - img "Thursday, Feb 8, 12:00 PM, 90.95. Navigator 3." [ref=f6e105]
+                          - img "Thursday, Mar 1, 12:00 PM, 93.65. Navigator 3." [ref=f6e106]
+                          - img "Thursday, Mar 22, 12:00 PM, 92.37. Navigator 3." [ref=f6e107]
+                          - img "Thursday, Apr 12, 12:00 PM, 92.88. Navigator 3." [ref=f6e108]
+                          - img "Thursday, May 3, 12:00 PM, 95.11. Navigator 3." [ref=f6e109]
+                          - img "Thursday, May 24, 12:00 PM, 98.00. Navigator 3." [ref=f6e110]
+                          - img "Thursday, Jun 14, 12:00 PM, 101.25. Navigator 3." [ref=f6e111]
+                          - img "Thursday, Jul 5, 12:00 PM, 100.56. Navigator 3." [ref=f6e112]
+                          - img "Thursday, Jul 26, 12:00 PM, 106.92. Navigator 3." [ref=f6e113]
+                          - img "Thursday, Aug 16, 12:00 PM, 108.11. Navigator 3." [ref=f6e114]
+                          - img "Thursday, Sep 6, 12:00 PM, 110.85. Navigator 3." [ref=f6e115]
+                          - img "Thursday, Sep 27, 12:00 PM, 113.84. Navigator 3." [ref=f6e116]
+                          - img "Thursday, Oct 18, 12:00 PM, 108.44. Navigator 3." [ref=f6e117]
+                          - img "Thursday, Nov 8, 12:00 PM, 107.29. Navigator 3." [ref=f6e118]
+                          - img "Thursday, Nov 29, 12:00 PM, 107.15. Navigator 3." [ref=f6e119]
+                          - img "Thursday, Dec 20, 12:00 PM, 103.38. Navigator 3." [ref=f6e120]
+                          - img "Thursday, Jan 10, 12:00 PM, 103.13. Navigator 3." [ref=f6e121]
+                          - img "Thursday, Jan 31, 12:00 PM, 105.52. Navigator 3." [ref=f6e122]
+                          - img "Thursday, Feb 21, 12:00 PM, 109.32. Navigator 3." [ref=f6e123]
+                          - img "Thursday, Mar 14, 12:00 PM, 114.54. Navigator 3." [ref=f6e124]
+                          - img "Thursday, Apr 4, 12:00 PM, 119.02. Navigator 3." [ref=f6e125]
+                          - img "Thursday, Apr 25, 12:00 PM, 125.97. Navigator 3." [ref=f6e126]
+                          - img "Thursday, May 16, 12:00 PM, 126.41. Navigator 3." [ref=f6e127]
+                          - img "Thursday, Jun 6, 12:00 PM, 127.82. Navigator 3." [ref=f6e128]
+                          - img "Thursday, Jun 27, 12:00 PM, 135.55. Navigator 3." [ref=f6e129]
+                          - img "Thursday, Jul 18, 12:00 PM, 138.26. Navigator 3." [ref=f6e130]
+                          - img "Thursday, Aug 8, 12:00 PM, 136.64. Navigator 3." [ref=f6e131]
+                          - img "Thursday, Aug 29, 12:00 PM, 137.23. Navigator 3." [ref=f6e132]
+                          - img "Thursday, Sep 19, 12:00 PM, 138.03. Navigator 3." [ref=f6e133]
+                          - img "Thursday, Oct 10, 12:00 PM, 138.24. Navigator 3." [ref=f6e134]
+                          - img "Thursday, Oct 31, 12:00 PM, 142.31. Navigator 3." [ref=f6e135]
+                          - img "Thursday, Nov 21, 12:00 PM, 149.64. Navigator 3." [ref=f6e136]
+                          - img "Thursday, Dec 12, 12:00 PM, 152.67. Navigator 3." [ref=f6e137]
+                          - img "Thursday, Jan 2, 12:00 PM, 159.01. Navigator 3." [ref=f6e138]
+                          - img "Thursday, Jan 23, 12:00 PM, 166.04. Navigator 3." [ref=f6e139]
+                          - img "Thursday, Feb 13, 12:00 PM, 183.31. Navigator 3." [ref=f6e140]
+                          - img "Thursday, Mar 5, 12:00 PM, 161.87. Navigator 3." [ref=f6e141]
+                          - img "Thursday, Mar 26, 12:00 PM, 147.91. Navigator 3." [ref=f6e142]
+                          - img "Thursday, Apr 16, 12:00 PM, 170.58. Navigator 3." [ref=f6e143]
+                          - img "Thursday, May 7, 12:00 PM, 179.88. Navigator 3." [ref=f6e144]
+                          - img "Thursday, May 28, 12:00 PM, 183.74. Navigator 3." [ref=f6e145]
+                          - img "Thursday, Jun 18, 12:00 PM, 194.28. Navigator 3." [ref=f6e146]
+                          - img "Thursday, Jul 9, 12:00 PM, 207.35. Navigator 3." [ref=f6e147]
+                          - img "Thursday, Jul 30, 12:00 PM, 208.43. Navigator 3." [ref=f6e148]
+                          - img "Thursday, Aug 20, 12:00 PM, 213.62. Navigator 3." [ref=f6e149]
+                          - img "Thursday, Sep 10, 12:00 PM, 211.56. Navigator 3." [ref=f6e150]
+                          - img "Thursday, Oct 1, 12:00 PM, 207.98. Navigator 3." [ref=f6e151]
+                          - img "Thursday, Oct 22, 12:00 PM, 214.16. Navigator 3." [ref=f6e152]
+                          - img "Thursday, Nov 12, 12:00 PM, 214.38. Navigator 3." [ref=f6e153]
+                          - img "Thursday, Dec 3, 12:00 PM, 213.80. Navigator 3." [ref=f6e154]
+                          - img "Thursday, Dec 24, 12:00 PM, 220.70. Navigator 3." [ref=f6e155]
+                          - img "Thursday, Jan 14, 12:00 PM, 217.99. Navigator 3." [ref=f6e156]
+                          - img "Thursday, Feb 4, 12:00 PM, 239.37. Navigator 3." [ref=f6e157]
+                          - img "Thursday, Feb 25, 12:00 PM, 235.22. Navigator 3." [ref=f6e158]
+                          - img "Thursday, Mar 18, 12:00 PM, 234.33. Navigator 3." [ref=f6e159]
+                          - img "Thursday, Apr 8, 12:00 PM, 249.38. Navigator 3." [ref=f6e160]
+                          - img "Thursday, Apr 29, 12:00 PM, 255.13. Navigator 3." [ref=f6e161]
+                          - img "Thursday, May 20, 12:00 PM, 246.64. Navigator 3." [ref=f6e162]
+                          - img "Thursday, Jun 10, 12:00 PM, 254.45. Navigator 3." [ref=f6e163]
+                          - img "Thursday, Jul 1, 12:00 PM, 271.31. Navigator 3." [ref=f6e164]
+                          - img "Thursday, Jul 22, 12:00 PM, 283.29. Navigator 3." [ref=f6e165]
+                          - img "Thursday, Aug 12, 12:00 PM, 290.76. Navigator 3." [ref=f6e166]
+                          - img "Thursday, Sep 2, 12:00 PM, 300.79. Navigator 3." [ref=f6e167]
+                          - img "Thursday, Sep 23, 12:00 PM, 295.07. Navigator 3." [ref=f6e168]
+                          - img "Thursday, Oct 14, 12:00 PM, 299.19. Navigator 3." [ref=f6e169]
+                          - img "Thursday, Nov 4, 12:00 PM, 329.28. Navigator 3." [ref=f6e170]
+                          - img "Thursday, Nov 25, 12:00 PM, 335.28. Navigator 3." [ref=f6e171]
+                          - img "Thursday, Dec 16, 12:00 PM, 331.28. Navigator 3." [ref=f6e172]
+                          - img "Thursday, Jan 6, 12:00 PM, 324.79. Navigator 3." [ref=f6e173]
+                          - img "Thursday, Jan 27, 12:00 PM, 302.41. Navigator 3." [ref=f6e174]
+                          - img "Thursday, Feb 17, 12:00 PM, 296.26. Navigator 3." [ref=f6e175]
+                          - img "Thursday, Mar 10, 12:00 PM, 289.48. Navigator 3." [ref=f6e176]
+                          - img "Thursday, Mar 31, 12:00 PM, 306.13. Navigator 3." [ref=f6e177]
+                          - img "Thursday, Apr 21, 12:00 PM, 281.65. Navigator 3." [ref=f6e178]
+                          - img "Thursday, May 12, 12:00 PM, 267.17. Navigator 3." [ref=f6e179]
+                          - img "Thursday, Jun 2, 12:00 PM, 267.16. Navigator 3." [ref=f6e180]
+                          - img "Thursday, Jun 23, 12:00 PM, 254.47. Navigator 3." [ref=f6e181]
+                          - img "Thursday, Jul 14, 12:00 PM, 260.58. Navigator 3." [ref=f6e182]
+                          - img "Thursday, Aug 4, 12:00 PM, 277.95. Navigator 3." [ref=f6e183]
+                          - img "Thursday, Aug 25, 12:00 PM, 275.79. Navigator 3." [ref=f6e184]
+                          - img "Thursday, Sep 15, 12:00 PM, 250.01. Navigator 3." [ref=f6e185]
+                          - img "Thursday, Oct 6, 12:00 PM, 236.56. Navigator 3." [ref=f6e186]
+                          - img "Thursday, Oct 27, 12:00 PM, 233.24. Navigator 3." [ref=f6e187]
+                          - img "Thursday, Nov 17, 12:00 PM, 240.12. Navigator 3." [ref=f6e188]
+                          - img "Thursday, Dec 8, 12:00 PM, 249.32. Navigator 3." [ref=f6e189]
+                          - img "Thursday, Dec 29, 12:00 PM, 236.30. Navigator 3." [ref=f6e190]
+                          - img "Thursday, Jan 19, 12:00 PM, 238.51. Navigator 3." [ref=f6e191]
+                          - img "Thursday, Feb 9, 12:00 PM, 261.13. Navigator 3." [ref=f6e192]
+                          - img "Thursday, Mar 2, 12:00 PM, 251.86. Navigator 3." [ref=f6e193]
+                          - img "Thursday, Mar 23, 12:00 PM, 274.45. Navigator 3." [ref=f6e194]
+                          - img "Thursday, Apr 13, 12:00 PM, 287.11. Navigator 3." [ref=f6e195]
+                          - img "Thursday, May 4, 12:00 PM, 302.87. Navigator 3." [ref=f6e196]
+                          - img "Thursday, May 25, 12:00 PM, 322.05. Navigator 3." [ref=f6e197]
+                          - img "Thursday, Jun 15, 12:00 PM, 334.66. Navigator 3." [ref=f6e198]
+                          - img "Thursday, Jul 6, 12:00 PM, 337.05. Navigator 3." [ref=f6e199]
+                          - img "Thursday, Jul 27, 12:00 PM, 340.54. Navigator 3." [ref=f6e200]
+                          - img "Thursday, Aug 17, 12:00 PM, 322.42. Navigator 3." [ref=f6e201]
+                          - img "Thursday, Sep 7, 12:00 PM, 331.62. Navigator 3." [ref=f6e202]
+                          - img "Thursday, Sep 28, 12:00 PM, 319.18. Navigator 3." [ref=f6e203]
+                          - img "Thursday, Oct 19, 12:00 PM, 330.70. Navigator 3." [ref=f6e204]
+                          - img "Thursday, Nov 9, 12:00 PM, 359.06. Navigator 3." [ref=f6e205]
+                          - img "Thursday, Nov 30, 12:00 PM, 375.36. Navigator 3." [ref=f6e206]
+                          - img "Thursday, Dec 21, 12:00 PM, 372.96. Navigator 3." [ref=f6e207]
+                          - img "Thursday, Jan 11, 12:00 PM, 381.21. Navigator 3." [ref=f6e208]
+                          - img "Thursday, Feb 1, 12:00 PM, 406.50. Navigator 3." [ref=f6e209]
+                          - img "Thursday, Feb 22, 12:00 PM, 408.61. Navigator 3." [ref=f6e210]
+                          - img "Thursday, Mar 14, 12:00 PM, 415.58. Navigator 3." [ref=f6e211]
+                          - img "Thursday, Apr 4, 12:00 PM, 422.89. Navigator 3." [ref=f6e212]
+                          - img "Thursday, Apr 25, 12:00 PM, 403.83. Navigator 3." [ref=f6e213]
+                          - img "Thursday, May 16, 12:00 PM, 419.81. Navigator 3." [ref=f6e214]
+                          - img "Thursday, Jun 6, 12:00 PM, 426.93. Navigator 3." [ref=f6e215]
+                          - img "Thursday, Jun 27, 12:00 PM, 452.70. Navigator 3." [ref=f6e216]
+                          - img "Thursday, Jul 11, 2024, 461.68. Navigator 3." [ref=f6e217]
+                        - region "Navigator 3, series 5 of 6 with 175 data points. Y axis, navigator-y-axis. X axis, navigator-x-axis." [ref=f6e220]:
+                          - img "Monday, Jul 14, 2014, 23.87. Navigator 3." [ref=f6e221]
+                          - img "Thursday, Aug 7, 12:00 PM, 24.11. Navigator 3." [ref=f6e222]
+                          - img "Thursday, Aug 28, 12:00 PM, 25.19. Navigator 3." [ref=f6e223]
+                          - img "Thursday, Sep 18, 12:00 PM, 25.19. Navigator 3." [ref=f6e224]
+                          - img "Thursday, Oct 9, 12:00 PM, 24.84. Navigator 3." [ref=f6e225]
+                          - img "Thursday, Oct 30, 12:00 PM, 26.57. Navigator 3." [ref=f6e226]
+                          - img "Thursday, Nov 20, 12:00 PM, 28.71. Navigator 3." [ref=f6e227]
+                          - img "Thursday, Dec 11, 12:00 PM, 28.08. Navigator 3." [ref=f6e228]
+                          - img "Thursday, Jan 1, 12:00 PM, 27.73. Navigator 3." [ref=f6e229]
+                          - img "Thursday, Jan 22, 12:00 PM, 27.85. Navigator 3." [ref=f6e230]
+                          - img "Thursday, Feb 12, 12:00 PM, 30.90. Navigator 3." [ref=f6e231]
+                          - img "Thursday, Mar 5, 12:00 PM, 31.91. Navigator 3." [ref=f6e232]
+                          - img "Thursday, Mar 26, 12:00 PM, 31.41. Navigator 3." [ref=f6e233]
+                          - img "Thursday, Apr 16, 12:00 PM, 31.78. Navigator 3." [ref=f6e234]
+                          - img "Thursday, May 7, 12:00 PM, 31.90. Navigator 3." [ref=f6e235]
+                          - img "Thursday, May 28, 12:00 PM, 32.62. Navigator 3." [ref=f6e236]
+                          - img "Thursday, Jun 18, 12:00 PM, 31.89. Navigator 3." [ref=f6e237]
+                          - img "Thursday, Jul 9, 12:00 PM, 31.37. Navigator 3." [ref=f6e238]
+                          - img "Thursday, Jul 30, 12:00 PM, 30.49. Navigator 3." [ref=f6e239]
+                          - img "Thursday, Aug 20, 12:00 PM, 28.16. Navigator 3." [ref=f6e240]
+                          - img "Thursday, Sep 10, 12:00 PM, 28.16. Navigator 3." [ref=f6e241]
+                          - img "Thursday, Oct 1, 12:00 PM, 27.98. Navigator 3." [ref=f6e242]
+                          - img "Thursday, Oct 22, 12:00 PM, 28.66. Navigator 3." [ref=f6e243]
+                          - img "Thursday, Nov 12, 12:00 PM, 29.54. Navigator 3." [ref=f6e244]
+                          - img "Thursday, Dec 3, 12:00 PM, 29.29. Navigator 3." [ref=f6e245]
+                          - img "Thursday, Dec 24, 12:00 PM, 27.09. Navigator 3." [ref=f6e246]
+                          - img "Thursday, Jan 14, 12:00 PM, 24.75. Navigator 3." [ref=f6e247]
+                          - img "Thursday, Feb 4, 12:00 PM, 23.90. Navigator 3." [ref=f6e248]
+                          - img "Thursday, Feb 25, 12:00 PM, 24.48. Navigator 3." [ref=f6e249]
+                          - img "Thursday, Mar 17, 12:00 PM, 26.01. Navigator 3." [ref=f6e250]
+                          - img "Thursday, Apr 7, 12:00 PM, 27.40. Navigator 3." [ref=f6e251]
+                          - img "Thursday, Apr 28, 12:00 PM, 24.97. Navigator 3." [ref=f6e252]
+                          - img "Thursday, May 19, 12:00 PM, 23.76. Navigator 3." [ref=f6e253]
+                          - img "Thursday, Jun 9, 12:00 PM, 24.53. Navigator 3." [ref=f6e254]
+                          - img "Thursday, Jun 30, 12:00 PM, 23.76. Navigator 3." [ref=f6e255]
+                          - img "Thursday, Jul 21, 12:00 PM, 24.87. Navigator 3." [ref=f6e256]
+                          - img "Thursday, Aug 11, 12:00 PM, 26.96. Navigator 3." [ref=f6e257]
+                          - img "Thursday, Sep 1, 12:00 PM, 26.75. Navigator 3." [ref=f6e258]
+                          - img "Thursday, Sep 22, 12:00 PM, 28.15. Navigator 3." [ref=f6e259]
+                          - img "Thursday, Oct 13, 12:00 PM, 28.94. Navigator 3." [ref=f6e260]
+                          - img "Thursday, Nov 3, 12:00 PM, 28.06. Navigator 3." [ref=f6e261]
+                          - img "Thursday, Nov 24, 12:00 PM, 27.54. Navigator 3." [ref=f6e262]
+                          - img "Thursday, Dec 15, 12:00 PM, 28.58. Navigator 3." [ref=f6e263]
+                          - img "Thursday, Jan 5, 12:00 PM, 29.41. Navigator 3." [ref=f6e264]
+                          - img "Thursday, Jan 26, 12:00 PM, 30.62. Navigator 3." [ref=f6e265]
+                          - img "Thursday, Feb 16, 12:00 PM, 33.58. Navigator 3." [ref=f6e266]
+                          - img "Thursday, Mar 9, 12:00 PM, 34.79. Navigator 3." [ref=f6e267]
+                          - img "Thursday, Mar 30, 12:00 PM, 35.67. Navigator 3." [ref=f6e268]
+                          - img "Thursday, Apr 20, 12:00 PM, 35.63. Navigator 3." [ref=f6e269]
+                          - img "Thursday, May 11, 12:00 PM, 37.90. Navigator 3." [ref=f6e270]
+                          - img "Thursday, Jun 1, 12:00 PM, 38.42. Navigator 3." [ref=f6e271]
+                          - img "Thursday, Jun 22, 12:00 PM, 36.27. Navigator 3." [ref=f6e272]
+                          - img "Thursday, Jul 13, 12:00 PM, 36.77. Navigator 3." [ref=f6e273]
+                          - img "Thursday, Aug 3, 12:00 PM, 38.65. Navigator 3." [ref=f6e274]
+                          - img "Thursday, Aug 24, 12:00 PM, 40.16. Navigator 3." [ref=f6e275]
+                          - img "Thursday, Sep 14, 12:00 PM, 39.69. Navigator 3." [ref=f6e276]
+                          - img "Thursday, Oct 5, 12:00 PM, 38.65. Navigator 3." [ref=f6e277]
+                          - img "Thursday, Oct 26, 12:00 PM, 40.43. Navigator 3." [ref=f6e278]
+                          - img "Thursday, Nov 16, 12:00 PM, 43.30. Navigator 3." [ref=f6e279]
+                          - img "Thursday, Dec 7, 12:00 PM, 42.83. Navigator 3." [ref=f6e280]
+                          - img "Thursday, Dec 28, 12:00 PM, 43.26. Navigator 3." [ref=f6e281]
+                          - img "Thursday, Jan 18, 12:00 PM, 43.91. Navigator 3." [ref=f6e282]
+                          - img "Thursday, Feb 8, 12:00 PM, 41.02. Navigator 3." [ref=f6e283]
+                          - img "Thursday, Mar 1, 12:00 PM, 43.98. Navigator 3." [ref=f6e284]
+                          - img "Thursday, Mar 22, 12:00 PM, 43.35. Navigator 3." [ref=f6e285]
+                          - img "Thursday, Apr 12, 12:00 PM, 43.05. Navigator 3." [ref=f6e286]
+                          - img "Thursday, May 3, 12:00 PM, 43.79. Navigator 3." [ref=f6e287]
+                          - img "Thursday, May 24, 12:00 PM, 46.94. Navigator 3." [ref=f6e288]
+                          - img "Thursday, Jun 14, 12:00 PM, 47.49. Navigator 3." [ref=f6e289]
+                          - img "Thursday, Jul 5, 12:00 PM, 46.73. Navigator 3." [ref=f6e290]
+                          - img "Thursday, Jul 26, 12:00 PM, 48.63. Navigator 3." [ref=f6e291]
+                          - img "Thursday, Aug 16, 12:00 PM, 52.95. Navigator 3." [ref=f6e292]
+                          - img "Thursday, Sep 6, 12:00 PM, 55.83. Navigator 3." [ref=f6e293]
+                          - img "Thursday, Sep 27, 12:00 PM, 55.79. Navigator 3." [ref=f6e294]
+                          - img "Thursday, Oct 18, 12:00 PM, 54.90. Navigator 3." [ref=f6e295]
+                          - img "Thursday, Nov 8, 12:00 PM, 51.01. Navigator 3." [ref=f6e296]
+                          - img "Thursday, Nov 29, 12:00 PM, 44.32. Navigator 3." [ref=f6e297]
+                          - img "Thursday, Dec 20, 12:00 PM, 40.33. Navigator 3." [ref=f6e298]
+                          - img "Thursday, Jan 10, 12:00 PM, 38.12. Navigator 3." [ref=f6e299]
+                          - img "Thursday, Jan 31, 12:00 PM, 40.86. Navigator 3." [ref=f6e300]
+                          - img "Thursday, Feb 21, 12:00 PM, 43.04. Navigator 3." [ref=f6e301]
+                          - img "Thursday, Mar 14, 12:00 PM, 45.53. Navigator 3." [ref=f6e302]
+                          - img "Thursday, Apr 4, 12:00 PM, 48.57. Navigator 3." [ref=f6e303]
+                          - img "Thursday, Apr 25, 12:00 PM, 51.27. Navigator 3." [ref=f6e304]
+                          - img "Thursday, May 16, 12:00 PM, 47.79. Navigator 3." [ref=f6e305]
+                          - img "Thursday, Jun 6, 12:00 PM, 46.22. Navigator 3." [ref=f6e306]
+                          - img "Thursday, Jun 27, 12:00 PM, 49.87. Navigator 3." [ref=f6e307]
+                          - img "Thursday, Jul 18, 12:00 PM, 51.17. Navigator 3." [ref=f6e308]
+                          - img "Thursday, Aug 8, 12:00 PM, 50.97. Navigator 3." [ref=f6e309]
+                          - img "Thursday, Aug 29, 12:00 PM, 52.21. Navigator 3." [ref=f6e310]
+                          - img "Thursday, Sep 19, 12:00 PM, 54.91. Navigator 3." [ref=f6e311]
+                          - img "Thursday, Oct 10, 12:00 PM, 57.29. Navigator 3." [ref=f6e312]
+                          - img "Thursday, Oct 31, 12:00 PM, 62.42. Navigator 3." [ref=f6e313]
+                          - img "Thursday, Nov 21, 12:00 PM, 66.13. Navigator 3." [ref=f6e314]
+                          - img "Thursday, Dec 12, 12:00 PM, 67.90. Navigator 3." [ref=f6e315]
+                          - img "Thursday, Jan 2, 12:00 PM, 74.08. Navigator 3." [ref=f6e316]
+                          - img "Thursday, Jan 23, 12:00 PM, 79.13. Navigator 3." [ref=f6e317]
+                          - img "Thursday, Feb 13, 12:00 PM, 80.15. Navigator 3." [ref=f6e318]
+                          - img "Thursday, Mar 5, 12:00 PM, 70.86. Navigator 3." [ref=f6e319]
+                          - img "Thursday, Mar 26, 12:00 PM, 61.25. Navigator 3." [ref=f6e320]
+                          - img "Thursday, Apr 16, 12:00 PM, 68.74. Navigator 3." [ref=f6e321]
+                          - img "Thursday, May 7, 12:00 PM, 74.81. Navigator 3." [ref=f6e322]
+                          - img "Thursday, May 28, 12:00 PM, 79.97. Navigator 3." [ref=f6e323]
+                          - img "Thursday, Jun 18, 12:00 PM, 87.62. Navigator 3." [ref=f6e324]
+                          - img "Thursday, Jul 9, 12:00 PM, 94.31. Navigator 3." [ref=f6e325]
+                          - img "Thursday, Jul 30, 12:00 PM, 101.15. Navigator 3." [ref=f6e326]
+                          - img "Thursday, Aug 20, 12:00 PM, 118.71. Navigator 3." [ref=f6e327]
+                          - img "Thursday, Sep 10, 12:00 PM, 118.02. Navigator 3." [ref=f6e328]
+                          - img "Thursday, Oct 1, 12:00 PM, 113.39. Navigator 3." [ref=f6e329]
+                          - img "Thursday, Oct 22, 12:00 PM, 116.97. Navigator 3." [ref=f6e330]
+                          - img "Thursday, Nov 12, 12:00 PM, 117.06. Navigator 3." [ref=f6e331]
+                          - img "Thursday, Dec 3, 12:00 PM, 120.52. Navigator 3." [ref=f6e332]
+                          - img "Thursday, Dec 24, 12:00 PM, 130.30. Navigator 3." [ref=f6e333]
+                          - img "Thursday, Jan 14, 12:00 PM, 130.75. Navigator 3." [ref=f6e334]
+                          - img "Thursday, Feb 4, 12:00 PM, 136.88. Navigator 3." [ref=f6e335]
+                          - img "Thursday, Feb 25, 12:00 PM, 125.69. Navigator 3." [ref=f6e336]
+                          - img "Thursday, Mar 18, 12:00 PM, 121.54. Navigator 3." [ref=f6e337]
+                          - img "Thursday, Apr 8, 12:00 PM, 128.30. Navigator 3." [ref=f6e338]
+                          - img "Thursday, Apr 29, 12:00 PM, 132.25. Navigator 3." [ref=f6e339]
+                          - img "Thursday, May 20, 12:00 PM, 125.82. Navigator 3." [ref=f6e340]
+                          - img "Thursday, Jun 10, 12:00 PM, 127.47. Navigator 3." [ref=f6e341]
+                          - img "Thursday, Jul 1, 12:00 PM, 137.62. Navigator 3." [ref=f6e342]
+                          - img "Thursday, Jul 22, 12:00 PM, 146.38. Navigator 3." [ref=f6e343]
+                          - img "Thursday, Aug 12, 12:00 PM, 147.41. Navigator 3." [ref=f6e344]
+                          - img "Thursday, Sep 2, 12:00 PM, 151.72. Navigator 3." [ref=f6e345]
+                          - img "Thursday, Sep 23, 12:00 PM, 145.45. Navigator 3." [ref=f6e346]
+                          - img "Thursday, Oct 14, 12:00 PM, 144.33. Navigator 3." [ref=f6e347]
+                          - img "Thursday, Nov 4, 12:00 PM, 149.93. Navigator 3." [ref=f6e348]
+                          - img "Thursday, Nov 25, 12:00 PM, 159.29. Navigator 3." [ref=f6e349]
+                          - img "Thursday, Dec 16, 12:00 PM, 173.79. Navigator 3." [ref=f6e350]
+                          - img "Thursday, Jan 6, 12:00 PM, 176.24. Navigator 3." [ref=f6e351]
+                          - img "Thursday, Jan 27, 12:00 PM, 167.44. Navigator 3." [ref=f6e352]
+                          - img "Thursday, Feb 17, 12:00 PM, 168.99. Navigator 3." [ref=f6e353]
+                          - img "Thursday, Mar 10, 12:00 PM, 160.47. Navigator 3." [ref=f6e354]
+                          - img "Thursday, Mar 31, 12:00 PM, 173.47. Navigator 3." [ref=f6e355]
+                          - img "Thursday, Apr 21, 12:00 PM, 163.90. Navigator 3." [ref=f6e356]
+                          - img "Thursday, May 12, 12:00 PM, 150.05. Navigator 3." [ref=f6e357]
+                          - img "Thursday, Jun 2, 12:00 PM, 145.30. Navigator 3." [ref=f6e358]
+                          - img "Thursday, Jun 23, 12:00 PM, 136.20. Navigator 3." [ref=f6e359]
+                          - img "Thursday, Jul 14, 12:00 PM, 148.09. Navigator 3." [ref=f6e360]
+                          - img "Thursday, Aug 4, 12:00 PM, 162.64. Navigator 3." [ref=f6e361]
+                          - img "Thursday, Aug 25, 12:00 PM, 166.25. Navigator 3." [ref=f6e362]
+                          - img "Thursday, Sep 15, 12:00 PM, 154.73. Navigator 3." [ref=f6e363]
+                          - img "Thursday, Oct 6, 12:00 PM, 143.51. Navigator 3." [ref=f6e364]
+                          - img "Thursday, Oct 27, 12:00 PM, 146.58. Navigator 3." [ref=f6e365]
+                          - img "Thursday, Nov 17, 12:00 PM, 146.88. Navigator 3." [ref=f6e366]
+                          - img "Thursday, Dec 8, 12:00 PM, 143.27. Navigator 3." [ref=f6e367]
+                          - img "Thursday, Dec 29, 12:00 PM, 129.68. Navigator 3." [ref=f6e368]
+                          - img "Thursday, Jan 19, 12:00 PM, 137.30. Navigator 3." [ref=f6e369]
+                          - img "Thursday, Feb 9, 12:00 PM, 151.12. Navigator 3." [ref=f6e370]
+                          - img "Thursday, Mar 2, 12:00 PM, 149.18. Navigator 3." [ref=f6e371]
+                          - img "Thursday, Mar 23, 12:00 PM, 157.64. Navigator 3." [ref=f6e372]
+                          - img "Thursday, Apr 13, 12:00 PM, 164.64. Navigator 3." [ref=f6e373]
+                          - img "Thursday, May 4, 12:00 PM, 169.40. Navigator 3." [ref=f6e374]
+                          - img "Thursday, May 25, 12:00 PM, 174.90. Navigator 3." [ref=f6e375]
+                          - img "Thursday, Jun 15, 12:00 PM, 183.06. Navigator 3." [ref=f6e376]
+                          - img "Thursday, Jul 6, 12:00 PM, 190.01. Navigator 3." [ref=f6e377]
+                          - img "Thursday, Jul 27, 12:00 PM, 193.04. Navigator 3." [ref=f6e378]
+                          - img "Thursday, Aug 17, 12:00 PM, 177.58. Navigator 3." [ref=f6e379]
+                          - img "Thursday, Sep 7, 12:00 PM, 181.30. Navigator 3." [ref=f6e380]
+                          - img "Thursday, Sep 28, 12:00 PM, 174.26. Navigator 3." [ref=f6e381]
+                          - img "Thursday, Oct 19, 12:00 PM, 175.30. Navigator 3." [ref=f6e382]
+                          - img "Thursday, Nov 9, 12:00 PM, 181.44. Navigator 3." [ref=f6e383]
+                          - img "Thursday, Nov 30, 12:00 PM, 191.38. Navigator 3." [ref=f6e384]
+                          - img "Thursday, Dec 21, 12:00 PM, 194.98. Navigator 3." [ref=f6e385]
+                          - img "Thursday, Jan 11, 12:00 PM, 185.22. Navigator 3." [ref=f6e386]
+                          - img "Thursday, Feb 1, 12:00 PM, 190.04. Navigator 3." [ref=f6e387]
+                          - img "Thursday, Feb 22, 12:00 PM, 182.78. Navigator 3." [ref=f6e388]
+                          - img "Thursday, Mar 14, 12:00 PM, 172.59. Navigator 3." [ref=f6e389]
+                          - img "Thursday, Apr 4, 12:00 PM, 170.70. Navigator 3." [ref=f6e390]
+                          - img "Thursday, Apr 25, 12:00 PM, 170.17. Navigator 3." [ref=f6e391]
+                          - img "Thursday, May 16, 12:00 PM, 187.25. Navigator 3." [ref=f6e392]
+                          - img "Thursday, Jun 6, 12:00 PM, 198.54. Navigator 3." [ref=f6e393]
+                          - img "Thursday, Jun 27, 12:00 PM, 214.48. Navigator 3." [ref=f6e394]
+                          - img "Thursday, Jul 11, 2024, 229.26. Navigator 3." [ref=f6e395]
+                        - region "Navigator 3, series 6 of 6 with 175 data points. Y axis, navigator-y-axis. X axis, navigator-x-axis." [ref=f6e398]:
+                          - img "Monday, Jul 14, 2014, 29.42. Navigator 3." [ref=f6e399]
+                          - img "Thursday, Aug 7, 12:00 PM, 28.64. Navigator 3." [ref=f6e400]
+                          - img "Thursday, Aug 28, 12:00 PM, 28.97. Navigator 3." [ref=f6e401]
+                          - img "Thursday, Sep 18, 12:00 PM, 29.14. Navigator 3." [ref=f6e402]
+                          - img "Thursday, Oct 9, 12:00 PM, 27.74. Navigator 3." [ref=f6e403]
+                          - img "Thursday, Oct 30, 12:00 PM, 27.17. Navigator 3." [ref=f6e404]
+                          - img "Thursday, Nov 20, 12:00 PM, 27.07. Navigator 3." [ref=f6e405]
+                          - img "Thursday, Dec 11, 12:00 PM, 26.12. Navigator 3." [ref=f6e406]
+                          - img "Thursday, Jan 1, 12:00 PM, 25.95. Navigator 3." [ref=f6e407]
+                          - img "Thursday, Jan 22, 12:00 PM, 25.74. Navigator 3." [ref=f6e408]
+                          - img "Thursday, Feb 12, 12:00 PM, 26.77. Navigator 3." [ref=f6e409]
+                          - img "Thursday, Mar 5, 12:00 PM, 27.88. Navigator 3." [ref=f6e410]
+                          - img "Thursday, Mar 26, 12:00 PM, 27.69. Navigator 3." [ref=f6e411]
+                          - img "Thursday, Apr 16, 12:00 PM, 26.92. Navigator 3." [ref=f6e412]
+                          - img "Thursday, May 7, 12:00 PM, 26.88. Navigator 3." [ref=f6e413]
+                          - img "Thursday, May 28, 12:00 PM, 26.85. Navigator 3." [ref=f6e414]
+                          - img "Thursday, Jun 18, 12:00 PM, 26.66. Navigator 3." [ref=f6e415]
+                          - img "Thursday, Jul 9, 12:00 PM, 27.23. Navigator 3." [ref=f6e416]
+                          - img "Thursday, Jul 30, 12:00 PM, 31.94. Navigator 3." [ref=f6e417]
+                          - img "Thursday, Aug 20, 12:00 PM, 31.91. Navigator 3." [ref=f6e418]
+                          - img "Thursday, Sep 10, 12:00 PM, 30.99. Navigator 3." [ref=f6e419]
+                          - img "Thursday, Oct 1, 12:00 PM, 31.22. Navigator 3." [ref=f6e420]
+                          - img "Thursday, Oct 22, 12:00 PM, 33.83. Navigator 3." [ref=f6e421]
+                          - img "Thursday, Nov 12, 12:00 PM, 36.54. Navigator 3." [ref=f6e422]
+                          - img "Thursday, Dec 3, 12:00 PM, 37.71. Navigator 3." [ref=f6e423]
+                          - img "Thursday, Dec 24, 12:00 PM, 37.71. Navigator 3." [ref=f6e424]
+                          - img "Thursday, Jan 14, 12:00 PM, 35.90. Navigator 3." [ref=f6e425]
+                          - img "Thursday, Feb 4, 12:00 PM, 35.48. Navigator 3." [ref=f6e426]
+                          - img "Thursday, Feb 25, 12:00 PM, 35.25. Navigator 3." [ref=f6e427]
+                          - img "Thursday, Mar 17, 12:00 PM, 36.29. Navigator 3." [ref=f6e428]
+                          - img "Thursday, Apr 7, 12:00 PM, 37.25. Navigator 3." [ref=f6e429]
+                          - img "Thursday, Apr 28, 12:00 PM, 35.90. Navigator 3." [ref=f6e430]
+                          - img "Thursday, May 19, 12:00 PM, 35.74. Navigator 3." [ref=f6e431]
+                          - img "Thursday, Jun 9, 12:00 PM, 36.03. Navigator 3." [ref=f6e432]
+                          - img "Thursday, Jun 30, 12:00 PM, 34.58. Navigator 3." [ref=f6e433]
+                          - img "Thursday, Jul 21, 12:00 PM, 36.74. Navigator 3." [ref=f6e434]
+                          - img "Thursday, Aug 11, 12:00 PM, 38.94. Navigator 3." [ref=f6e435]
+                          - img "Thursday, Sep 1, 12:00 PM, 38.56. Navigator 3." [ref=f6e436]
+                          - img "Thursday, Sep 22, 12:00 PM, 38.70. Navigator 3." [ref=f6e437]
+                          - img "Thursday, Oct 13, 12:00 PM, 39.21. Navigator 3." [ref=f6e438]
+                          - img "Thursday, Nov 3, 12:00 PM, 39.15. Navigator 3." [ref=f6e439]
+                          - img "Thursday, Nov 24, 12:00 PM, 38.02. Navigator 3." [ref=f6e440]
+                          - img "Thursday, Dec 15, 12:00 PM, 39.32. Navigator 3." [ref=f6e441]
+                          - img "Thursday, Jan 5, 12:00 PM, 39.76. Navigator 3." [ref=f6e442]
+                          - img "Thursday, Jan 26, 12:00 PM, 40.53. Navigator 3." [ref=f6e443]
+                          - img "Thursday, Feb 16, 12:00 PM, 40.98. Navigator 3." [ref=f6e444]
+                          - img "Thursday, Mar 9, 12:00 PM, 41.88. Navigator 3." [ref=f6e445]
+                          - img "Thursday, Mar 30, 12:00 PM, 41.43. Navigator 3." [ref=f6e446]
+                          - img "Thursday, Apr 20, 12:00 PM, 42.43. Navigator 3." [ref=f6e447]
+                          - img "Thursday, May 11, 12:00 PM, 46.46. Navigator 3." [ref=f6e448]
+                          - img "Thursday, Jun 1, 12:00 PM, 48.37. Navigator 3." [ref=f6e449]
+                          - img "Thursday, Jun 22, 12:00 PM, 47.22. Navigator 3." [ref=f6e450]
+                          - img "Thursday, Jul 13, 12:00 PM, 47.04. Navigator 3." [ref=f6e451]
+                          - img "Thursday, Aug 3, 12:00 PM, 46.66. Navigator 3." [ref=f6e452]
+                          - img "Thursday, Aug 24, 12:00 PM, 46.10. Navigator 3." [ref=f6e453]
+                          - img "Thursday, Sep 14, 12:00 PM, 46.39. Navigator 3." [ref=f6e454]
+                          - img "Thursday, Oct 5, 12:00 PM, 48.09. Navigator 3." [ref=f6e455]
+                          - img "Thursday, Oct 26, 12:00 PM, 49.90. Navigator 3." [ref=f6e456]
+                          - img "Thursday, Nov 16, 12:00 PM, 51.47. Navigator 3." [ref=f6e457]
+                          - img "Thursday, Dec 7, 12:00 PM, 51.60. Navigator 3." [ref=f6e458]
+                          - img "Thursday, Dec 28, 12:00 PM, 53.36. Navigator 3." [ref=f6e459]
+                          - img "Thursday, Jan 18, 12:00 PM, 56.79. Navigator 3." [ref=f6e460]
+                          - img "Thursday, Feb 8, 12:00 PM, 54.57. Navigator 3." [ref=f6e461]
+                          - img "Thursday, Mar 1, 12:00 PM, 55.51. Navigator 3." [ref=f6e462]
+                          - img "Thursday, Mar 22, 12:00 PM, 54.25. Navigator 3." [ref=f6e463]
+                          - img "Thursday, Apr 12, 12:00 PM, 51.85. Navigator 3." [ref=f6e464]
+                          - img "Thursday, May 3, 12:00 PM, 52.39. Navigator 3." [ref=f6e465]
+                          - img "Thursday, May 24, 12:00 PM, 54.01. Navigator 3." [ref=f6e466]
+                          - img "Thursday, Jun 14, 12:00 PM, 57.31. Navigator 3." [ref=f6e467]
+                          - img "Thursday, Jul 5, 12:00 PM, 56.80. Navigator 3." [ref=f6e468]
+                          - img "Thursday, Jul 26, 12:00 PM, 60.94. Navigator 3." [ref=f6e469]
+                          - img "Thursday, Aug 16, 12:00 PM, 61.14. Navigator 3." [ref=f6e470]
+                          - img "Thursday, Sep 6, 12:00 PM, 59.83. Navigator 3." [ref=f6e471]
+                          - img "Thursday, Sep 27, 12:00 PM, 58.97. Navigator 3." [ref=f6e472]
+                          - img "Thursday, Oct 18, 12:00 PM, 54.98. Navigator 3." [ref=f6e473]
+                          - img "Thursday, Nov 8, 12:00 PM, 52.81. Navigator 3." [ref=f6e474]
+                          - img "Thursday, Nov 29, 12:00 PM, 52.81. Navigator 3." [ref=f6e475]
+                          - img "Thursday, Dec 20, 12:00 PM, 51.47. Navigator 3." [ref=f6e476]
+                          - img "Thursday, Jan 10, 12:00 PM, 53.24. Navigator 3." [ref=f6e477]
+                          - img "Thursday, Jan 31, 12:00 PM, 54.81. Navigator 3." [ref=f6e478]
+                          - img "Thursday, Feb 21, 12:00 PM, 55.76. Navigator 3." [ref=f6e479]
+                          - img "Thursday, Mar 14, 12:00 PM, 59.10. Navigator 3." [ref=f6e480]
+                          - img "Thursday, Apr 4, 12:00 PM, 59.80. Navigator 3." [ref=f6e481]
+                          - img "Thursday, Apr 25, 12:00 PM, 61.49. Navigator 3." [ref=f6e482]
+                          - img "Thursday, May 16, 12:00 PM, 57.76. Navigator 3." [ref=f6e483]
+                          - img "Thursday, Jun 6, 12:00 PM, 54.02. Navigator 3." [ref=f6e484]
+                          - img "Thursday, Jun 27, 12:00 PM, 55.12. Navigator 3." [ref=f6e485]
+                          - img "Thursday, Jul 18, 12:00 PM, 57.34. Navigator 3." [ref=f6e486]
+                          - img "Thursday, Aug 8, 12:00 PM, 59.51. Navigator 3." [ref=f6e487]
+                          - img "Thursday, Aug 29, 12:00 PM, 59.17. Navigator 3." [ref=f6e488]
+                          - img "Thursday, Sep 19, 12:00 PM, 61.44. Navigator 3." [ref=f6e489]
+                          - img "Thursday, Oct 10, 12:00 PM, 60.74. Navigator 3." [ref=f6e490]
+                          - img "Thursday, Oct 31, 12:00 PM, 63.72. Navigator 3." [ref=f6e491]
+                          - img "Thursday, Nov 21, 12:00 PM, 65.42. Navigator 3." [ref=f6e492]
+                          - img "Thursday, Dec 12, 12:00 PM, 66.93. Navigator 3." [ref=f6e493]
+                          - img "Thursday, Jan 2, 12:00 PM, 68.64. Navigator 3." [ref=f6e494]
+                          - img "Thursday, Jan 23, 12:00 PM, 72.86. Navigator 3." [ref=f6e495]
+                          - img "Thursday, Feb 13, 12:00 PM, 74.85. Navigator 3." [ref=f6e496]
+                          - img "Thursday, Mar 5, 12:00 PM, 65.47. Navigator 3." [ref=f6e497]
+                          - img "Thursday, Mar 26, 12:00 PM, 55.63. Navigator 3." [ref=f6e498]
+                          - img "Thursday, Apr 16, 12:00 PM, 62.12. Navigator 3." [ref=f6e499]
+                          - img "Thursday, May 7, 12:00 PM, 67.21. Navigator 3." [ref=f6e500]
+                          - img "Thursday, May 28, 12:00 PM, 70.77. Navigator 3." [ref=f6e501]
+                          - img "Thursday, Jun 18, 12:00 PM, 71.72. Navigator 3." [ref=f6e502]
+                          - img "Thursday, Jul 9, 12:00 PM, 74.36. Navigator 3." [ref=f6e503]
+                          - img "Thursday, Jul 30, 12:00 PM, 75.65. Navigator 3." [ref=f6e504]
+                          - img "Thursday, Aug 20, 12:00 PM, 78.08. Navigator 3." [ref=f6e505]
+                          - img "Thursday, Sep 10, 12:00 PM, 78.34. Navigator 3." [ref=f6e506]
+                          - img "Thursday, Oct 1, 12:00 PM, 73.13. Navigator 3." [ref=f6e507]
+                          - img "Thursday, Oct 22, 12:00 PM, 78.94. Navigator 3." [ref=f6e508]
+                          - img "Thursday, Nov 12, 12:00 PM, 87.13. Navigator 3." [ref=f6e509]
+                          - img "Thursday, Dec 3, 12:00 PM, 89.60. Navigator 3." [ref=f6e510]
+                          - img "Thursday, Dec 24, 12:00 PM, 87.42. Navigator 3." [ref=f6e511]
+                          - img "Thursday, Jan 14, 12:00 PM, 89.33. Navigator 3." [ref=f6e512]
+                          - img "Thursday, Feb 4, 12:00 PM, 99.59. Navigator 3." [ref=f6e513]
+                          - img "Thursday, Feb 25, 12:00 PM, 103.96. Navigator 3." [ref=f6e514]
+                          - img "Thursday, Mar 18, 12:00 PM, 102.85. Navigator 3." [ref=f6e515]
+                          - img "Thursday, Apr 8, 12:00 PM, 110.50. Navigator 3." [ref=f6e516]
+                          - img "Thursday, Apr 29, 12:00 PM, 117.38. Navigator 3." [ref=f6e517]
+                          - img "Thursday, May 20, 12:00 PM, 117.22. Navigator 3." [ref=f6e518]
+                          - img "Thursday, Jun 10, 12:00 PM, 124.23. Navigator 3." [ref=f6e519]
+                          - img "Thursday, Jul 1, 12:00 PM, 127.57. Navigator 3." [ref=f6e520]
+                          - img "Thursday, Jul 22, 12:00 PM, 133.70. Navigator 3." [ref=f6e521]
+                          - img "Thursday, Aug 12, 12:00 PM, 137.40. Navigator 3." [ref=f6e522]
+                          - img "Thursday, Sep 2, 12:00 PM, 144.01. Navigator 3." [ref=f6e523]
+                          - img "Thursday, Sep 23, 12:00 PM, 140.26. Navigator 3." [ref=f6e524]
+                          - img "Thursday, Oct 14, 12:00 PM, 139.58. Navigator 3." [ref=f6e525]
+                          - img "Thursday, Nov 4, 12:00 PM, 146.35. Navigator 3." [ref=f6e526]
+                          - img "Thursday, Nov 25, 12:00 PM, 146.29. Navigator 3." [ref=f6e527]
+                          - img "Thursday, Dec 16, 12:00 PM, 146.05. Navigator 3." [ref=f6e528]
+                          - img "Thursday, Jan 6, 12:00 PM, 142.17. Navigator 3." [ref=f6e529]
+                          - img "Thursday, Jan 27, 12:00 PM, 135.11. Navigator 3." [ref=f6e530]
+                          - img "Thursday, Feb 17, 12:00 PM, 134.89. Navigator 3." [ref=f6e531]
+                          - img "Thursday, Mar 10, 12:00 PM, 132.17. Navigator 3." [ref=f6e532]
+                          - img "Thursday, Mar 31, 12:00 PM, 139.91. Navigator 3." [ref=f6e533]
+                          - img "Thursday, Apr 21, 12:00 PM, 124.23. Navigator 3." [ref=f6e534]
+                          - img "Thursday, May 12, 12:00 PM, 115.04. Navigator 3." [ref=f6e535]
+                          - img "Thursday, Jun 2, 12:00 PM, 113.06. Navigator 3." [ref=f6e536]
+                          - img "Thursday, Jun 23, 12:00 PM, 111.01. Navigator 3." [ref=f6e537]
+                          - img "Thursday, Jul 14, 12:00 PM, 114.21. Navigator 3." [ref=f6e538]
+                          - img "Thursday, Aug 4, 12:00 PM, 116.30. Navigator 3." [ref=f6e539]
+                          - img "Thursday, Aug 25, 12:00 PM, 115.12. Navigator 3." [ref=f6e540]
+                          - img "Thursday, Sep 15, 12:00 PM, 105.37. Navigator 3." [ref=f6e541]
+                          - img "Thursday, Oct 6, 12:00 PM, 99.30. Navigator 3." [ref=f6e542]
+                          - img "Thursday, Oct 27, 12:00 PM, 95.92. Navigator 3." [ref=f6e543]
+                          - img "Thursday, Nov 17, 12:00 PM, 95.39. Navigator 3." [ref=f6e544]
+                          - img "Thursday, Dec 8, 12:00 PM, 96.09. Navigator 3." [ref=f6e545]
+                          - img "Thursday, Dec 29, 12:00 PM, 88.65. Navigator 3." [ref=f6e546]
+                          - img "Thursday, Jan 19, 12:00 PM, 94.94. Navigator 3." [ref=f6e547]
+                          - img "Thursday, Feb 9, 12:00 PM, 99.50. Navigator 3." [ref=f6e548]
+                          - img "Thursday, Mar 2, 12:00 PM, 92.11. Navigator 3." [ref=f6e549]
+                          - img "Thursday, Mar 23, 12:00 PM, 101.46. Navigator 3." [ref=f6e550]
+                          - img "Thursday, Apr 13, 12:00 PM, 106.30. Navigator 3." [ref=f6e551]
+                          - img "Thursday, May 4, 12:00 PM, 108.46. Navigator 3." [ref=f6e552]
+                          - img "Thursday, May 25, 12:00 PM, 123.11. Navigator 3." [ref=f6e553]
+                          - img "Thursday, Jun 15, 12:00 PM, 124.15. Navigator 3." [ref=f6e554]
+                          - img "Thursday, Jul 6, 12:00 PM, 120.65. Navigator 3." [ref=f6e555]
+                          - img "Thursday, Jul 27, 12:00 PM, 126.66. Navigator 3." [ref=f6e556]
+                          - img "Thursday, Aug 17, 12:00 PM, 130.47. Navigator 3." [ref=f6e557]
+                          - img "Thursday, Sep 7, 12:00 PM, 136.60. Navigator 3." [ref=f6e558]
+                          - img "Thursday, Sep 28, 12:00 PM, 134.17. Navigator 3." [ref=f6e559]
+                          - img "Thursday, Oct 19, 12:00 PM, 136.49. Navigator 3." [ref=f6e560]
+                          - img "Thursday, Nov 9, 12:00 PM, 132.10. Navigator 3." [ref=f6e561]
+                          - img "Thursday, Nov 30, 12:00 PM, 136.05. Navigator 3." [ref=f6e562]
+                          - img "Thursday, Dec 21, 12:00 PM, 138.24. Navigator 3." [ref=f6e563]
+                          - img "Thursday, Jan 11, 12:00 PM, 142.31. Navigator 3." [ref=f6e564]
+                          - img "Thursday, Feb 1, 12:00 PM, 148.30. Navigator 3." [ref=f6e565]
+                          - img "Thursday, Feb 22, 12:00 PM, 142.77. Navigator 3." [ref=f6e566]
+                          - img "Thursday, Mar 14, 12:00 PM, 141.63. Navigator 3." [ref=f6e567]
+                          - img "Thursday, Apr 4, 12:00 PM, 155.26. Navigator 3." [ref=f6e568]
+                          - img "Thursday, Apr 25, 12:00 PM, 161.90. Navigator 3." [ref=f6e569]
+                          - img "Thursday, May 16, 12:00 PM, 174.18. Navigator 3." [ref=f6e570]
+                          - img "Thursday, Jun 6, 12:00 PM, 176.67. Navigator 3." [ref=f6e571]
+                          - img "Thursday, Jun 27, 12:00 PM, 183.51. Navigator 3." [ref=f6e572]
+                          - img "Thursday, Jul 11, 2024, 190.22. Navigator 3." [ref=f6e573]
+                      - generic [ref=f6e578] [cursor=pointer]: Zoom ▾
+                      - generic [ref=f6e580]: Jul 14
+                      - generic [ref=f6e582]: "2020"
+                      - generic [ref=f6e584]: "-1.6%"
+                    - generic:
+                      - region "Axis zoom":
+                        - slider "Start, percent": "0"
+                        - slider "End, percent": "11"
+                  - generic [ref=f6e592]: End of interactive chart.
+              - link "Compare Series" [ref=e323] [cursor=pointer]:
+                - /url: /demo/stock/compare/
+                - heading "Compare Series" [level=3] [ref=e324]
+            - generic [ref=e325]:
+              - iframe [ref=e327]:
+                - generic [active] [ref=f7e1]:
+                  - region "Chart. Highcharts interactive chart." [ref=f7e2]:
+                    - generic [ref=f7e3]:
+                      - heading "Chart" [level=6] [ref=f7e4]
+                      - generic [ref=f7e5]: Combination chart with 2 data series.
+                      - generic [ref=f7e6]: A test case for dynamic data in financial charts.
+                      - generic [ref=f7e7]: The chart has 2 X axes displaying Time, and navigator-x-axis.
+                      - generic [ref=f7e8]: The chart has 2 Y axes displaying values, and navigator-y-axis.
+                    - combobox "Zoom" [ref=f7e13] [cursor=pointer]:
+                      - option "Zoom" [disabled]
+                      - option "View 1 second"
+                      - option "View 5 seconds"
+                      - option "View all" [selected]
+                    - generic [ref=f7e14]:
+                      - img "Interactive chart" [ref=f7e15]:
+                        - generic [ref=f7e23]:
+                          - region "Random data, series 1 of 2 with 5 data points. Y axis, values. X axis, Time." [ref=f7e24]:
+                            - 'img "Thursday, Dec 4, 06:54:42 AM, open: 23, high: 28, low: 18, close: 21. Random data." [ref=f7e25]'
+                            - 'img "Thursday, Dec 4, 06:54:43 AM, open: 23, high: 28, low: 18, close: 22. Random data." [ref=f7e26]'
+                            - 'img "Thursday, Dec 4, 06:54:44 AM, open: 23, high: 28, low: 18, close: 22. Random data." [ref=f7e27]'
+                            - 'img "Thursday, Dec 4, 06:54:45 AM, open: 23, high: 28, low: 18, close: 23. Random data." [ref=f7e28]'
+                            - 'img "Thursday, Dec 4, 06:54:46 AM, open: 23, high: 28, low: 18, close: 25. Random data." [ref=f7e29]'
+                          - region "Navigator 1, series 2 of 2 with 5 data points. Y axis, navigator-y-axis. X axis, navigator-x-axis." [ref=f7e31]:
+                            - img "Thursday, Dec 4, 06:54:42 AM, 23. Navigator 1." [ref=f7e32]
+                            - img "Thursday, Dec 4, 06:54:43 AM, 23. Navigator 1." [ref=f7e33]
+                            - img "Thursday, Dec 4, 06:54:44 AM, 23. Navigator 1." [ref=f7e34]
+                            - img "Thursday, Dec 4, 06:54:45 AM, 23. Navigator 1." [ref=f7e35]
+                            - img "Thursday, Dec 4, 06:54:46 AM, 23. Navigator 1." [ref=f7e36]
+                        - generic [ref=f7e41] [cursor=pointer]: All ▾
+                        - generic [ref=f7e42]:
+                          - generic [ref=f7e43]: 06:54:42 AM
+                          - generic [ref=f7e44]: 06:54:44 AM
+                          - generic [ref=f7e45]: 06:54:46 AM
+                        - generic [ref=f7e46]:
+                          - generic [ref=f7e47]:
+                            - generic [ref=f7e48]: 06:54:42 AM
+                            - text: 06:54:42 AM
+                          - generic [ref=f7e49]:
+                            - generic [ref=f7e50]: 06:54:44 AM
+                            - text: 06:54:44 AM
+                          - generic [ref=f7e51]:
+                            - generic [ref=f7e52]: …
+                            - text: …
+                        - generic [ref=f7e53]:
+                          - generic [ref=f7e54]: "15"
+                          - generic [ref=f7e55]: "20"
+                          - generic [ref=f7e56]: "25"
+                      - generic:
+                        - region "Axis zoom":
+                          - slider "Start, percent": "0"
+                          - slider "End, percent": "100"
+                    - generic [ref=f7e63]: End of interactive chart.
+                  - button "+" [ref=f7e64]
+              - link "Dynamic Data" [ref=e329] [cursor=pointer]:
+                - /url: /demo/stock/dynamic-update/
+                - heading "Dynamic Data" [level=3] [ref=e330]
+            - generic [ref=e331]:
+              - iframe [ref=e333]:
+                - region "Chart. Highcharts interactive chart." [ref=f10e2]:
+                  - generic [ref=f10e3]:
+                    - heading "Chart" [level=6] [ref=f10e4]
+                    - generic [ref=f10e5]: Combination chart with 3 data series.
+                    - generic [ref=f10e6]: The chart has 2 X axes displaying Time, and navigator-x-axis.
+                    - generic [ref=f10e7]: The chart has 2 Y axes displaying values, and navigator-y-axis.
+                  - generic:
+                    - combobox "Zoom" [ref=f10e12] [cursor=pointer]:
+                      - option "Zoom" [disabled]
+                      - option "View 1 month"
+                      - option "View 3 months"
+                      - option "View 6 months"
+                      - option "View year to date"
+                      - option "View 1 year" [selected]
+                      - option "View all"
+                    - textbox "Select start date." [ref=f10e13] [cursor=pointer]
+                    - textbox "Select end date." [ref=f10e14] [cursor=pointer]
+                  - generic [ref=f10e15]:
+                    - img "Interactive chart" [ref=f10e16]:
+                      - generic [ref=f10e23]:
+                        - region "AAPL Stock Price, series 1 of 3 with 54 data points. Y axis, values. X axis, Time." [ref=f10e24]:
+                          - 'img "week from Monday, May 17, 2021, open: 127.82, high: 128, low: 125.21, close: 125.43. AAPL Stock Price." [ref=f10e25]'
+                          - 'img "week from Monday, May 24, 2021, open: 126.01, high: 128.32, low: 124.55, close: 124.61. AAPL Stock Price." [ref=f10e26]'
+                          - 'img "week from Monday, May 31, 2021, open: 125.08, high: 126.16, low: 123.13, close: 125.89. AAPL Stock Price." [ref=f10e27]'
+                          - 'img "week from Monday, Jun 7, 2021, open: 126.17, high: 128.46, low: 124.83, close: 127.35. AAPL Stock Price." [ref=f10e28]'
+                          - 'img "week from Monday, Jun 14, 2021, open: 127.82, high: 132.55, low: 127.07, close: 130.46. AAPL Stock Price." [ref=f10e29]'
+                          - 'img "week from Monday, Jun 21, 2021, open: 130.3, high: 134.64, low: 129.21, close: 133.11. AAPL Stock Price." [ref=f10e30]'
+                          - 'img "week from Monday, Jun 28, 2021, open: 133.41, high: 140, low: 133.35, close: 139.96. AAPL Stock Price." [ref=f10e31]'
+                          - 'img "week from Monday, Jul 5, 2021, open: 140.07, high: 145.65, low: 140.07, close: 145.11. AAPL Stock Price." [ref=f10e32]'
+                          - 'img "week from Monday, Jul 12, 2021, open: 146.21, high: 150, low: 143.63, close: 146.39. AAPL Stock Price." [ref=f10e33]'
+                          - 'img "week from Monday, Jul 19, 2021, open: 143.75, high: 148.72, low: 141.67, close: 148.56. AAPL Stock Price." [ref=f10e34]'
+                          - 'img "week from Monday, Jul 26, 2021, open: 148.27, high: 149.83, low: 142.54, close: 145.86. AAPL Stock Price." [ref=f10e35]'
+                          - 'img "week from Monday, Aug 2, 2021, open: 146.36, high: 148.04, low: 145.18, close: 146.14. AAPL Stock Price." [ref=f10e36]'
+                          - 'img "week from Monday, Aug 9, 2021, open: 146.2, high: 149.44, low: 145.3, close: 149.1. AAPL Stock Price." [ref=f10e37]'
+                          - 'img "week from Monday, Aug 16, 2021, open: 148.54, high: 151.68, low: 144.5, close: 148.19. AAPL Stock Price." [ref=f10e38]'
+                          - 'img "week from Monday, Aug 23, 2021, open: 148.31, high: 150.86, low: 146.83, close: 148.6. AAPL Stock Price." [ref=f10e39]'
+                          - 'img "week from Monday, Aug 30, 2021, open: 149, high: 154.98, low: 148.61, close: 154.3. AAPL Stock Price." [ref=f10e40]'
+                          - 'img "week from Monday, Sep 6, 2021, open: 154.97, high: 157.26, low: 148.7, close: 148.97. AAPL Stock Price." [ref=f10e41]'
+                          - 'img "week from Monday, Sep 13, 2021, open: 150.63, high: 151.42, low: 145.76, close: 146.06. AAPL Stock Price." [ref=f10e42]'
+                          - 'img "week from Monday, Sep 20, 2021, open: 143.8, high: 147.47, low: 141.27, close: 146.92. AAPL Stock Price." [ref=f10e43]'
+                          - 'img "week from Monday, Sep 27, 2021, open: 145.47, high: 145.96, low: 139.11, close: 142.65. AAPL Stock Price." [ref=f10e44]'
+                          - 'img "week from Monday, Oct 4, 2021, open: 141.76, high: 144.22, low: 138.27, close: 142.9. AAPL Stock Price." [ref=f10e45]'
+                          - 'img "week from Monday, Oct 11, 2021, open: 142.27, high: 144.9, low: 139.2, close: 144.84. AAPL Stock Price." [ref=f10e46]'
+                          - 'img "week from Monday, Oct 18, 2021, open: 143.45, high: 150.18, low: 143.16, close: 148.69. AAPL Stock Price." [ref=f10e47]'
+                          - 'img "week from Monday, Oct 25, 2021, open: 148.68, high: 153.17, low: 146.41, close: 149.8. AAPL Stock Price." [ref=f10e48]'
+                          - 'img "week from Monday, Nov 1, 2021, open: 148.99, high: 152.43, low: 147.8, close: 151.28. AAPL Stock Price." [ref=f10e49]'
+                          - 'img "week from Monday, Nov 8, 2021, open: 151.41, high: 151.57, low: 147.48, close: 149.99. AAPL Stock Price." [ref=f10e50]'
+                          - 'img "week from Monday, Nov 15, 2021, open: 150.37, high: 161.02, low: 149.34, close: 160.55. AAPL Stock Price." [ref=f10e51]'
+                          - 'img "week from Monday, Nov 22, 2021, open: 161.68, high: 165.7, low: 156.36, close: 156.81. AAPL Stock Price." [ref=f10e52]'
+                          - 'img "week from Monday, Nov 29, 2021, open: 159.37, high: 170.3, low: 157.8, close: 161.84. AAPL Stock Price." [ref=f10e53]'
+                          - 'img "week from Monday, Dec 6, 2021, open: 164.29, high: 179.63, low: 164.28, close: 179.45. AAPL Stock Price." [ref=f10e54]'
+                          - 'img "week from Monday, Dec 13, 2021, open: 181.12, high: 182.13, low: 169.69, close: 171.14. AAPL Stock Price." [ref=f10e55]'
+                          - 'img "week from Monday, Dec 20, 2021, open: 168.28, high: 176.85, low: 167.46, close: 176.28. AAPL Stock Price." [ref=f10e56]'
+                          - 'img "week from Monday, Dec 27, 2021, open: 177.09, high: 181.33, low: 177.07, close: 177.57. AAPL Stock Price." [ref=f10e57]'
+                          - 'img "week from Monday, Jan 3, 2022, open: 177.83, high: 182.94, low: 171.03, close: 172.17. AAPL Stock Price." [ref=f10e58]'
+                          - 'img "week from Monday, Jan 10, 2022, open: 169.08, high: 177.18, low: 168.17, close: 173.07. AAPL Stock Price." [ref=f10e59]'
+                          - 'img "week from Monday, Jan 17, 2022, open: 171.51, high: 172.54, low: 162.3, close: 162.41. AAPL Stock Price." [ref=f10e60]'
+                          - 'img "week from Monday, Jan 24, 2022, open: 160.02, high: 170.35, low: 154.7, close: 170.33. AAPL Stock Price." [ref=f10e61]'
+                          - 'img "week from Monday, Jan 31, 2022, open: 170.16, high: 176.24, low: 169.51, close: 172.39. AAPL Stock Price." [ref=f10e62]'
+                          - 'img "week from Monday, Feb 7, 2022, open: 172.86, high: 176.65, low: 168.04, close: 168.64. AAPL Stock Price." [ref=f10e63]'
+                          - 'img "week from Monday, Feb 14, 2022, open: 167.37, high: 173.34, low: 166.19, close: 167.3. AAPL Stock Price." [ref=f10e64]'
+                          - 'img "week from Monday, Feb 21, 2022, open: 164.98, high: 166.69, low: 152, close: 164.85. AAPL Stock Price." [ref=f10e65]'
+                          - 'img "week from Monday, Feb 28, 2022, open: 163.06, high: 168.91, low: 161.97, close: 163.17. AAPL Stock Price." [ref=f10e66]'
+                          - 'img "week from Monday, Mar 7, 2022, open: 163.36, high: 165.02, low: 154.5, close: 154.73. AAPL Stock Price." [ref=f10e67]'
+                          - 'img "week from Monday, Mar 14, 2022, open: 151.45, high: 164.48, low: 150.1, close: 163.98. AAPL Stock Price." [ref=f10e68]'
+                          - 'img "week from Monday, Mar 21, 2022, open: 163.51, high: 175.28, low: 163.01, close: 174.72. AAPL Stock Price." [ref=f10e69]'
+                          - 'img "week from Monday, Mar 28, 2022, open: 172.17, high: 179.61, low: 171.94, close: 174.31. AAPL Stock Price." [ref=f10e70]'
+                          - 'img "week from Monday, Apr 4, 2022, open: 174.57, high: 178.49, low: 169.2, close: 170.09. AAPL Stock Price." [ref=f10e71]'
+                          - 'img "week from Monday, Apr 11, 2022, open: 168.71, high: 171.27, low: 165.04, close: 165.29. AAPL Stock Price." [ref=f10e72]'
+                          - 'img "week from Monday, Apr 18, 2022, open: 163.92, high: 171.53, low: 161.5, close: 161.79. AAPL Stock Price." [ref=f10e73]'
+                          - 'img "week from Monday, Apr 25, 2022, open: 161.12, high: 166.2, low: 155.38, close: 157.65. AAPL Stock Price." [ref=f10e74]'
+                          - 'img "week from Monday, May 2, 2022, open: 156.71, high: 166.48, low: 153.27, close: 157.28. AAPL Stock Price." [ref=f10e75]'
+                          - 'img "week from Monday, May 9, 2022, open: 154.93, high: 156.74, low: 138.8, close: 147.11. AAPL Stock Price." [ref=f10e76]'
+                          - 'img "week from Monday, May 16, 2022, open: 145.55, high: 149.77, low: 132.61, close: 137.59. AAPL Stock Price." [ref=f10e77]'
+                          - 'img "week from Monday, May 23, 2022, open: 137.79, high: 143.26, low: 137.65, close: 143.11. AAPL Stock Price." [ref=f10e78]'
+                        - region "Acceleration Bands (20, 0.001), series 2 of 3 with 54 data points. Y axis, values. X axis, Time." [ref=f10e82]
+                        - region "Navigator 1, series 3 of 3 with 183 data points. Y axis, navigator-y-axis. X axis, navigator-x-axis." [ref=f10e86]:
+                          - img "Tuesday, May 26, 01:30 PM, 79.96. Navigator 1." [ref=f10e87]
+                          - img "Saturday, May 30, 2020, 79.5. Navigator 1." [ref=f10e88]
+                          - img "Wednesday, Jun 3, 2020, 80.475. Navigator 1." [ref=f10e89]
+                          - img "Sunday, Jun 7, 2020, 81.7. Navigator 1." [ref=f10e90]
+                          - img "Thursday, Jun 11, 2020, 85.88. Navigator 1." [ref=f10e91]
+                          - img "Monday, Jun 15, 2020, 85.585. Navigator 1." [ref=f10e92]
+                          - img "Friday, Jun 19, 2020, 88.433333333333. Navigator 1." [ref=f10e93]
+                          - img "Tuesday, Jun 23, 2020, 90.026666666667. Navigator 1." [ref=f10e94]
+                          - img "Saturday, Jun 27, 2020, 90.64. Navigator 1." [ref=f10e95]
+                          - img "Wednesday, Jul 1, 2020, 90.3925. Navigator 1." [ref=f10e96]
+                          - img "Sunday, Jul 5, 2020, 92.5. Navigator 1." [ref=f10e97]
+                          - img "Thursday, Jul 9, 2020, 94.905. Navigator 1." [ref=f10e98]
+                          - img "Monday, Jul 13, 2020, 96.05. Navigator 1." [ref=f10e99]
+                          - img "Friday, Jul 17, 2020, 97.513333333333. Navigator 1." [ref=f10e100]
+                          - img "Tuesday, Jul 21, 2020, 97.426666666667. Navigator 1." [ref=f10e101]
+                          - img "Saturday, Jul 25, 2020, 93.995. Navigator 1." [ref=f10e102]
+                          - img "Wednesday, Jul 29, 2020, 94.005. Navigator 1." [ref=f10e103]
+                          - img "Sunday, Aug 2, 2020, 105.545. Navigator 1." [ref=f10e104]
+                          - img "Thursday, Aug 6, 2020, 110.53. Navigator 1." [ref=f10e105]
+                          - img "Monday, Aug 10, 2020, 112.285. Navigator 1." [ref=f10e106]
+                          - img "Friday, Aug 14, 2020, 113.25333333333. Navigator 1." [ref=f10e107]
+                          - img "Tuesday, Aug 18, 2020, 115.46333333333. Navigator 1." [ref=f10e108]
+                          - img "Saturday, Aug 22, 2020, 117.505. Navigator 1." [ref=f10e109]
+                          - img "Wednesday, Aug 26, 2020, 126.68. Navigator 1." [ref=f10e110]
+                          - img "Sunday, Aug 30, 2020, 126.795. Navigator 1." [ref=f10e111]
+                          - img "Thursday, Sep 3, 2020, 129.3325. Navigator 1." [ref=f10e112]
+                          - img "Monday, Sep 7, 2020, 113.95. Navigator 1." [ref=f10e113]
+                          - img "Friday, Sep 11, 2020, 117.39666666667. Navigator 1." [ref=f10e114]
+                          - img "Tuesday, Sep 15, 2020, 116.09333333333. Navigator 1." [ref=f10e115]
+                          - img "Saturday, Sep 19, 2020, 110.06. Navigator 1." [ref=f10e116]
+                          - img "Wednesday, Sep 23, 2020, 108.5025. Navigator 1." [ref=f10e117]
+                          - img "Sunday, Sep 27, 2020, 111.72. Navigator 1." [ref=f10e118]
+                          - img "Thursday, Oct 1, 2020, 114.7175. Navigator 1." [ref=f10e119]
+                          - img "Monday, Oct 5, 2020, 114.805. Navigator 1." [ref=f10e120]
+                          - img "Friday, Oct 9, 2020, 115.38333333333. Navigator 1." [ref=f10e121]
+                          - img "Tuesday, Oct 13, 2020, 122.11. Navigator 1." [ref=f10e122]
+                          - img "Saturday, Oct 17, 2020, 120. Navigator 1." [ref=f10e123]
+                          - img "Wednesday, Oct 21, 2020, 117.57. Navigator 1." [ref=f10e124]
+                          - img "Sunday, Oct 25, 2020, 115.2. Navigator 1." [ref=f10e125]
+                          - img "Thursday, Oct 29, 2020, 113.4925. Navigator 1." [ref=f10e126]
+                          - img "Monday, Nov 2, 2020, 109.385. Navigator 1." [ref=f10e127]
+                          - img "Friday, Nov 6, 2020, 116.80333333333. Navigator 1." [ref=f10e128]
+                          - img "Tuesday, Nov 10, 2020, 117.74666666667. Navigator 1." [ref=f10e129]
+                          - img "Saturday, Nov 14, 2020, 119.53. Navigator 1." [ref=f10e130]
+                          - img "Wednesday, Nov 18, 2020, 118.6675. Navigator 1." [ref=f10e131]
+                          - img "Sunday, Nov 22, 2020, 117.91. Navigator 1." [ref=f10e132]
+                          - img "Thursday, Nov 26, 2020, 115.34333333333. Navigator 1." [ref=f10e133]
+                          - img "Monday, Nov 30, 2020, 118.99. Navigator 1." [ref=f10e134]
+                          - img "Friday, Dec 4, 2020, 122.71333333333. Navigator 1." [ref=f10e135]
+                          - img "Tuesday, Dec 8, 2020, 123.73666666667. Navigator 1." [ref=f10e136]
+                          - img "Saturday, Dec 12, 2020, 121.465. Navigator 1." [ref=f10e137]
+                          - img "Wednesday, Dec 16, 2020, 125.8125. Navigator 1." [ref=f10e138]
+                          - img "Sunday, Dec 20, 2020, 126.99. Navigator 1." [ref=f10e139]
+                          - img "Thursday, Dec 24, 2020, 131.69666666667. Navigator 1." [ref=f10e140]
+                          - img "Monday, Dec 28, 2020, 136.02. Navigator 1." [ref=f10e141]
+                          - img "Friday, Jan 1, 2021, 134.83. Navigator 1." [ref=f10e142]
+                          - img "Tuesday, Jan 5, 2021, 130.04333333333. Navigator 1." [ref=f10e143]
+                          - img "Saturday, Jan 9, 2021, 130.395. Navigator 1." [ref=f10e144]
+                          - img "Wednesday, Jan 13, 2021, 129.3125. Navigator 1." [ref=f10e145]
+                          - img "Sunday, Jan 17, 2021, 128.78. Navigator 1." [ref=f10e146]
+                          - img "Thursday, Jan 21, 2021, 131.63. Navigator 1." [ref=f10e147]
+                          - img "Monday, Jan 25, 2021, 143.335. Navigator 1." [ref=f10e148]
+                          - img "Friday, Jan 29, 2021, 139.59333333333. Navigator 1." [ref=f10e149]
+                          - img "Tuesday, Feb 2, 2021, 135.08. Navigator 1." [ref=f10e150]
+                          - img "Saturday, Feb 6, 2021, 136.825. Navigator 1." [ref=f10e151]
+                          - img "Wednesday, Feb 10, 2021, 136.2575. Navigator 1." [ref=f10e152]
+                          - img "Sunday, Feb 14, 2021, 134.35. Navigator 1." [ref=f10e153]
+                          - img "Thursday, Feb 18, 2021, 131.545. Navigator 1." [ref=f10e154]
+                          - img "Monday, Feb 22, 2021, 125.885. Navigator 1." [ref=f10e155]
+                          - img "Friday, Feb 26, 2021, 124.07. Navigator 1." [ref=f10e156]
+                          - img "Tuesday, Mar 2, 2021, 125.65666666667. Navigator 1." [ref=f10e157]
+                          - img "Saturday, Mar 6, 2021, 121.365. Navigator 1." [ref=f10e158]
+                          - img "Wednesday, Mar 10, 2021, 121.0475. Navigator 1." [ref=f10e159]
+                          - img "Sunday, Mar 14, 2021, 120.905. Navigator 1." [ref=f10e160]
+                          - img "Thursday, Mar 18, 2021, 123.1325. Navigator 1." [ref=f10e161]
+                          - img "Monday, Mar 22, 2021, 121.83. Navigator 1." [ref=f10e162]
+                          - img "Friday, Mar 26, 2021, 120.90333333333. Navigator 1." [ref=f10e163]
+                          - img "Tuesday, Mar 30, 2021, 121.13666666667. Navigator 1." [ref=f10e164]
+                          - img "Saturday, Apr 3, 2021, 123.66. Navigator 1." [ref=f10e165]
+                          - img "Wednesday, Apr 7, 2021, 126.2875. Navigator 1." [ref=f10e166]
+                          - img "Sunday, Apr 11, 2021, 131.16. Navigator 1." [ref=f10e167]
+                          - img "Thursday, Apr 15, 2021, 133.875. Navigator 1." [ref=f10e168]
+                          - img "Monday, Apr 19, 2021, 134.265. Navigator 1." [ref=f10e169]
+                          - img "Friday, Apr 23, 2021, 132.52. Navigator 1." [ref=f10e170]
+                          - img "Tuesday, Apr 27, 2021, 134.71666666667. Navigator 1." [ref=f10e171]
+                          - img "Saturday, May 1, 2021, 134.125. Navigator 1." [ref=f10e172]
+                          - img "Wednesday, May 5, 2021, 130.08. Navigator 1." [ref=f10e173]
+                          - img "Sunday, May 9, 2021, 130.13. Navigator 1." [ref=f10e174]
+                          - img "Thursday, May 13, 2021, 124.4325. Navigator 1." [ref=f10e175]
+                          - img "Monday, May 17, 2021, 126.69. Navigator 1." [ref=f10e176]
+                          - img "Friday, May 21, 2021, 125.40333333333. Navigator 1." [ref=f10e177]
+                          - img "Tuesday, May 25, 2021, 126.93. Navigator 1." [ref=f10e178]
+                          - img "Saturday, May 29, 2021, 126.005. Navigator 1." [ref=f10e179]
+                          - img "Wednesday, Jun 2, 2021, 124.68. Navigator 1." [ref=f10e180]
+                          - img "Sunday, Jun 6, 2021, 125.12. Navigator 1." [ref=f10e181]
+                          - img "Thursday, Jun 10, 2021, 126.84. Navigator 1." [ref=f10e182]
+                          - img "Monday, Jun 14, 2021, 128.88. Navigator 1." [ref=f10e183]
+                          - img "Friday, Jun 18, 2021, 130.29333333333. Navigator 1." [ref=f10e184]
+                          - img "Tuesday, Jun 22, 2021, 132.06666666667. Navigator 1." [ref=f10e185]
+                          - img "Saturday, Jun 26, 2021, 133.955. Navigator 1." [ref=f10e186]
+                          - img "Wednesday, Jun 30, 2021, 135.245. Navigator 1." [ref=f10e187]
+                          - img "Sunday, Jul 4, 2021, 137.9. Navigator 1." [ref=f10e188]
+                          - img "Thursday, Jul 8, 2021, 141.985. Navigator 1." [ref=f10e189]
+                          - img "Monday, Jul 12, 2021, 145.12. Navigator 1." [ref=f10e190]
+                          - img "Friday, Jul 16, 2021, 148.6. Navigator 1." [ref=f10e191]
+                          - img "Tuesday, Jul 20, 2021, 144.24666666667. Navigator 1." [ref=f10e192]
+                          - img "Saturday, Jul 24, 2021, 146.745. Navigator 1." [ref=f10e193]
+                          - img "Wednesday, Jul 28, 2021, 146.7225. Navigator 1." [ref=f10e194]
+                          - img "Sunday, Aug 1, 2021, 145.37. Navigator 1." [ref=f10e195]
+                          - img "Thursday, Aug 5, 2021, 146.6025. Navigator 1." [ref=f10e196]
+                          - img "Monday, Aug 9, 2021, 146.32. Navigator 1." [ref=f10e197]
+                          - img "Friday, Aug 13, 2021, 147.07. Navigator 1." [ref=f10e198]
+                          - img "Tuesday, Aug 17, 2021, 149.52333333333. Navigator 1." [ref=f10e199]
+                          - img "Saturday, Aug 21, 2021, 146.235. Navigator 1." [ref=f10e200]
+                          - img "Wednesday, Aug 25, 2021, 148.98. Navigator 1." [ref=f10e201]
+                          - img "Sunday, Aug 29, 2021, 148.24. Navigator 1." [ref=f10e202]
+                          - img "Thursday, Sep 2, 2021, 153.28. Navigator 1." [ref=f10e203]
+                          - img "Monday, Sep 6, 2021, 154.97. Navigator 1." [ref=f10e204]
+                          - img "Friday, Sep 10, 2021, 155.82333333333. Navigator 1." [ref=f10e205]
+                          - img "Tuesday, Sep 14, 2021, 149.84666666667. Navigator 1." [ref=f10e206]
+                          - img "Saturday, Sep 18, 2021, 148.63. Navigator 1." [ref=f10e207]
+                          - img "Wednesday, Sep 22, 2021, 144.7075. Navigator 1." [ref=f10e208]
+                          - img "Sunday, Sep 26, 2021, 145.565. Navigator 1." [ref=f10e209]
+                          - img "Thursday, Sep 30, 2021, 142.82. Navigator 1." [ref=f10e210]
+                          - img "Monday, Oct 4, 2021, 140.625. Navigator 1." [ref=f10e211]
+                          - img "Friday, Oct 8, 2021, 142.18666666667. Navigator 1." [ref=f10e212]
+                          - img "Tuesday, Oct 12, 2021, 142.24666666667. Navigator 1." [ref=f10e213]
+                          - img "Saturday, Oct 16, 2021, 142.94. Navigator 1." [ref=f10e214]
+                          - img "Wednesday, Oct 20, 2021, 146.9925. Navigator 1." [ref=f10e215]
+                          - img "Sunday, Oct 24, 2021, 149.185. Navigator 1." [ref=f10e216]
+                          - img "Thursday, Oct 28, 2021, 148.9325. Navigator 1." [ref=f10e217]
+                          - img "Monday, Nov 1, 2021, 148.825. Navigator 1." [ref=f10e218]
+                          - img "Friday, Nov 5, 2021, 151.28666666667. Navigator 1." [ref=f10e219]
+                          - img "Tuesday, Nov 9, 2021, 150.54333333333. Navigator 1." [ref=f10e220]
+                          - img "Saturday, Nov 13, 2021, 148.695. Navigator 1." [ref=f10e221]
+                          - img "Wednesday, Nov 17, 2021, 151.255. Navigator 1." [ref=f10e222]
+                          - img "Sunday, Nov 21, 2021, 159.665. Navigator 1." [ref=f10e223]
+                          - img "Thursday, Nov 25, 2021, 160.48. Navigator 1." [ref=f10e224]
+                          - img "Monday, Nov 29, 2021, 159.68. Navigator 1." [ref=f10e225]
+                          - img "Friday, Dec 3, 2021, 163.41333333333. Navigator 1." [ref=f10e226]
+                          - img "Tuesday, Dec 7, 2021, 168.5. Navigator 1." [ref=f10e227]
+                          - img "Saturday, Dec 11, 2021, 175.06. Navigator 1." [ref=f10e228]
+                          - img "Wednesday, Dec 15, 2021, 177.69. Navigator 1." [ref=f10e229]
+                          - img "Sunday, Dec 19, 2021, 169.105. Navigator 1." [ref=f10e230]
+                          - img "Thursday, Dec 23, 2021, 173.48333333333. Navigator 1." [ref=f10e231]
+                          - img "Monday, Dec 27, 2021, 178.625. Navigator 1." [ref=f10e232]
+                          - img "Friday, Dec 31, 2021, 178.96333333333. Navigator 1." [ref=f10e233]
+                          - img "Tuesday, Jan 4, 2022, 180.02333333333. Navigator 1." [ref=f10e234]
+                          - img "Saturday, Jan 8, 2022, 172.795. Navigator 1." [ref=f10e235]
+                          - img "Wednesday, Jan 12, 2022, 173.325. Navigator 1." [ref=f10e236]
+                          - img "Sunday, Jan 16, 2022, 171.34. Navigator 1." [ref=f10e237]
+                          - img "Thursday, Jan 20, 2022, 168.2275. Navigator 1." [ref=f10e238]
+                          - img "Monday, Jan 24, 2022, 159.5. Navigator 1." [ref=f10e239]
+                          - img "Friday, Jan 28, 2022, 163.88666666667. Navigator 1." [ref=f10e240]
+                          - img "Tuesday, Feb 1, 2022, 172.97333333333. Navigator 1." [ref=f10e241]
+                          - img "Saturday, Feb 5, 2022, 173.08. Navigator 1." [ref=f10e242]
+                          - img "Wednesday, Feb 9, 2022, 173.695. Navigator 1." [ref=f10e243]
+                          - img "Sunday, Feb 13, 2022, 169.85. Navigator 1." [ref=f10e244]
+                          - img "Thursday, Feb 17, 2022, 170.9175. Navigator 1." [ref=f10e245]
+                          - img "Monday, Feb 21, 2022, 164.98. Navigator 1." [ref=f10e246]
+                          - img "Friday, Feb 25, 2022, 160.65333333333. Navigator 1." [ref=f10e247]
+                          - img "Tuesday, Mar 1, 2022, 164.05. Navigator 1." [ref=f10e248]
+                          - img "Saturday, Mar 5, 2022, 166.48. Navigator 1." [ref=f10e249]
+                          - img "Wednesday, Mar 9, 2022, 160.965. Navigator 1." [ref=f10e250]
+                          - img "Sunday, Mar 13, 2022, 155.19. Navigator 1." [ref=f10e251]
+                          - img "Thursday, Mar 17, 2022, 156.7675. Navigator 1." [ref=f10e252]
+                          - img "Monday, Mar 21, 2022, 164.51. Navigator 1." [ref=f10e253]
+                          - img "Friday, Mar 25, 2022, 170.97666666667. Navigator 1." [ref=f10e254]
+                          - img "Tuesday, Mar 29, 2022, 175.80333333333. Navigator 1." [ref=f10e255]
+                          - img "Saturday, Apr 2, 2022, 175.935. Navigator 1." [ref=f10e256]
+                          - img "Wednesday, Apr 6, 2022, 173.8975. Navigator 1." [ref=f10e257]
+                          - img "Sunday, Apr 10, 2022, 170.245. Navigator 1." [ref=f10e258]
+                          - img "Thursday, Apr 14, 2022, 168.67666666667. Navigator 1." [ref=f10e259]
+                          - img "Monday, Apr 18, 2022, 164.47. Navigator 1." [ref=f10e260]
+                          - img "Friday, Apr 22, 2022, 168.04333333333. Navigator 1." [ref=f10e261]
+                          - img "Tuesday, Apr 26, 2022, 159.76. Navigator 1." [ref=f10e262]
+                          - img "Saturday, Apr 30, 2022, 160.545. Navigator 1." [ref=f10e263]
+                          - img "Wednesday, May 4, 2022, 159.595. Navigator 1." [ref=f10e264]
+                          - img "Sunday, May 8, 2022, 155.47. Navigator 1." [ref=f10e265]
+                          - img "Thursday, May 12, 2022, 149.095. Navigator 1." [ref=f10e266]
+                          - img "Monday, May 16, 2022, 147.205. Navigator 1." [ref=f10e267]
+                          - img "Friday, May 20, 2022, 141.94. Navigator 1." [ref=f10e268]
+                          - img "Tuesday, May 24, 02:11:11 PM, 139.295. Navigator 1." [ref=f10e269]
+                      - generic [ref=f10e274] [cursor=pointer]: 1y ▾
+                      - generic [ref=f10e275]:
+                        - generic [ref=f10e276]: Jul 2021
+                        - generic [ref=f10e277]: Jan 2022
+                      - generic [ref=f10e279]:
+                        - generic [ref=f10e280]: "2022"
+                        - text: "2022"
+                      - generic [ref=f10e281]:
+                        - generic [ref=f10e282]: "100"
+                        - generic [ref=f10e283]: "150"
+                    - generic:
+                      - region "Axis zoom":
+                        - slider "Start, percent": "50"
+                        - slider "End, percent": "100"
+                  - generic [ref=f10e292]: End of interactive chart.
+              - link "Accelleration Bands" [ref=e335] [cursor=pointer]:
+                - /url: https://www.highcharts.com/demo/stock/all-indicators/
+                - heading "Accelleration Bands" [level=3] [ref=e336]
+            - generic [ref=e337]:
+              - iframe [ref=e339]:
+                - region "Chart. Highcharts interactive chart." [ref=f11e2]:
+                  - generic [ref=f11e3]:
+                    - heading "Chart" [level=6] [ref=f11e4]
+                    - generic [ref=f11e5]: Combination chart with 2 data series.
+                    - generic [ref=f11e6]: The chart has 2 X axes displaying Time, and navigator-x-axis.
+                    - generic [ref=f11e7]: The chart has 2 Y axes displaying values, and navigator-y-axis.
+                  - generic:
+                    - combobox "Zoom" [ref=f11e12] [cursor=pointer]:
+                      - option "Zoom" [disabled]
+                      - option "View 1 day"
+                      - option "View 1 month"
+                      - option "View 3 months"
+                      - option "View 6 months"
+                      - option "View year to date"
+                      - option "View 1 year"
+                      - option "View all"
+                    - textbox "Select start date." [ref=f11e13] [cursor=pointer]
+                    - textbox "Select end date." [ref=f11e14] [cursor=pointer]
+                  - generic [ref=f11e15]:
+                    - img "Interactive chart" [ref=f11e16]:
+                      - generic [ref=f11e23]:
+                        - region "AAPL, series 1 of 2 with 65 data points. Y axis, values. X axis, Time." [ref=f11e24]:
+                          - 'img "week from Monday, Feb 15, 2021, open: 129.20, high: 130.71, low: 127.41, close: 129.87. AAPL." [ref=f11e25]'
+                          - 'img "week from Monday, Feb 22, 2021, open: 128.01, high: 129.72, low: 118.39, close: 121.26. AAPL." [ref=f11e26]'
+                          - 'img "week from Monday, Mar 1, 2021, open: 123.75, high: 128.72, low: 117.57, close: 121.42. AAPL." [ref=f11e27]'
+                          - 'img "week from Monday, Mar 8, 2021, open: 120.93, high: 123.21, low: 116.21, close: 121.03. AAPL." [ref=f11e28]'
+                          - 'img "week from Monday, Mar 15, 2021, open: 121.41, high: 127.22, low: 119.68, close: 119.99. AAPL." [ref=f11e29]'
+                          - 'img "week from Monday, Mar 22, 2021, open: 120.33, high: 124.24, low: 118.92, close: 121.21. AAPL." [ref=f11e30]'
+                          - 'img "week from Monday, Mar 29, 2021, open: 121.65, high: 124.18, low: 118.86, close: 123.00. AAPL." [ref=f11e31]'
+                          - 'img "week from Monday, Apr 5, 2021, open: 123.87, high: 133.04, low: 123.07, close: 133.00. AAPL." [ref=f11e32]'
+                          - 'img "week from Monday, Apr 12, 2021, open: 132.52, high: 135.00, low: 130.63, close: 134.16. AAPL." [ref=f11e33]'
+                          - 'img "week from Monday, Apr 19, 2021, open: 133.51, high: 135.53, low: 131.30, close: 134.32. AAPL." [ref=f11e34]'
+                          - 'img "week from Monday, Apr 26, 2021, open: 134.83, high: 137.07, low: 131.07, close: 131.46. AAPL." [ref=f11e35]'
+                          - 'img "week from Monday, May 3, 2021, open: 132.04, high: 134.07, low: 126.70, close: 130.21. AAPL." [ref=f11e36]'
+                          - 'img "week from Monday, May 10, 2021, open: 129.41, high: 129.54, low: 122.25, close: 127.45. AAPL." [ref=f11e37]'
+                          - 'img "week from Monday, May 17, 2021, open: 126.82, high: 128.00, low: 122.86, close: 125.43. AAPL." [ref=f11e38]'
+                          - 'img "week from Monday, May 24, 2021, open: 126.01, high: 128.32, low: 124.55, close: 124.61. AAPL." [ref=f11e39]'
+                          - 'img "week from Monday, May 31, 2021, open: 125.08, high: 126.16, low: 123.13, close: 125.89. AAPL." [ref=f11e40]'
+                          - 'img "week from Monday, Jun 7, 2021, open: 126.17, high: 128.46, low: 124.83, close: 127.35. AAPL." [ref=f11e41]'
+                          - 'img "week from Monday, Jun 14, 2021, open: 127.82, high: 132.55, low: 127.07, close: 130.46. AAPL." [ref=f11e42]'
+                          - 'img "week from Monday, Jun 21, 2021, open: 130.30, high: 134.64, low: 129.21, close: 133.11. AAPL." [ref=f11e43]'
+                          - 'img "week from Monday, Jun 28, 2021, open: 133.41, high: 140.00, low: 133.35, close: 139.96. AAPL." [ref=f11e44]'
+                          - 'img "week from Monday, Jul 5, 2021, open: 140.07, high: 145.65, low: 140.07, close: 145.11. AAPL." [ref=f11e45]'
+                          - 'img "week from Monday, Jul 12, 2021, open: 146.21, high: 150.00, low: 143.63, close: 146.39. AAPL." [ref=f11e46]'
+                          - 'img "week from Monday, Jul 19, 2021, open: 143.75, high: 148.72, low: 141.67, close: 148.56. AAPL." [ref=f11e47]'
+                          - 'img "week from Monday, Jul 26, 2021, open: 148.27, high: 149.83, low: 142.54, close: 145.86. AAPL." [ref=f11e48]'
+                          - 'img "week from Monday, Aug 2, 2021, open: 146.36, high: 148.04, low: 145.18, close: 146.14. AAPL." [ref=f11e49]'
+                          - 'img "week from Monday, Aug 9, 2021, open: 146.20, high: 149.44, low: 145.30, close: 149.10. AAPL." [ref=f11e50]'
+                          - 'img "week from Monday, Aug 16, 2021, open: 148.54, high: 151.68, low: 144.50, close: 148.19. AAPL." [ref=f11e51]'
+                          - 'img "week from Monday, Aug 23, 2021, open: 148.31, high: 150.86, low: 146.83, close: 148.60. AAPL." [ref=f11e52]'
+                          - 'img "week from Monday, Aug 30, 2021, open: 149.00, high: 154.98, low: 148.61, close: 154.30. AAPL." [ref=f11e53]'
+                          - 'img "week from Monday, Sep 6, 2021, open: 154.97, high: 157.26, low: 148.70, close: 148.97. AAPL." [ref=f11e54]'
+                          - 'img "week from Monday, Sep 13, 2021, open: 150.63, high: 151.42, low: 145.76, close: 146.06. AAPL." [ref=f11e55]'
+                          - 'img "week from Monday, Sep 20, 2021, open: 143.80, high: 147.47, low: 141.27, close: 146.92. AAPL." [ref=f11e56]'
+                          - 'img "week from Monday, Sep 27, 2021, open: 145.47, high: 145.96, low: 139.11, close: 142.65. AAPL." [ref=f11e57]'
+                          - 'img "week from Monday, Oct 4, 2021, open: 141.76, high: 144.22, low: 138.27, close: 142.90. AAPL." [ref=f11e58]'
+                          - 'img "week from Monday, Oct 11, 2021, open: 142.27, high: 144.90, low: 139.20, close: 144.84. AAPL." [ref=f11e59]'
+                          - 'img "week from Monday, Oct 18, 2021, open: 143.45, high: 150.18, low: 143.16, close: 148.69. AAPL." [ref=f11e60]'
+                          - 'img "week from Monday, Oct 25, 2021, open: 148.68, high: 153.17, low: 146.41, close: 149.80. AAPL." [ref=f11e61]'
+                          - 'img "week from Monday, Nov 1, 2021, open: 148.99, high: 152.43, low: 147.80, close: 151.28. AAPL." [ref=f11e62]'
+                          - 'img "week from Monday, Nov 8, 2021, open: 151.41, high: 151.57, low: 147.48, close: 149.99. AAPL." [ref=f11e63]'
+                          - 'img "week from Monday, Nov 15, 2021, open: 150.37, high: 161.02, low: 149.34, close: 160.55. AAPL." [ref=f11e64]'
+                          - 'img "week from Monday, Nov 22, 2021, open: 161.68, high: 165.70, low: 156.36, close: 156.81. AAPL." [ref=f11e65]'
+                          - 'img "week from Monday, Nov 29, 2021, open: 159.37, high: 170.30, low: 157.80, close: 161.84. AAPL." [ref=f11e66]'
+                          - 'img "week from Monday, Dec 6, 2021, open: 164.29, high: 179.63, low: 164.28, close: 179.45. AAPL." [ref=f11e67]'
+                          - 'img "week from Monday, Dec 13, 2021, open: 181.12, high: 182.13, low: 169.69, close: 171.14. AAPL." [ref=f11e68]'
+                          - 'img "week from Monday, Dec 20, 2021, open: 168.28, high: 176.85, low: 167.46, close: 176.28. AAPL." [ref=f11e69]'
+                          - 'img "week from Monday, Dec 27, 2021, open: 177.09, high: 181.33, low: 177.07, close: 177.57. AAPL." [ref=f11e70]'
+                          - 'img "week from Monday, Jan 3, 2022, open: 177.83, high: 182.94, low: 171.03, close: 172.17. AAPL." [ref=f11e71]'
+                          - 'img "week from Monday, Jan 10, 2022, open: 169.08, high: 177.18, low: 168.17, close: 173.07. AAPL." [ref=f11e72]'
+                          - 'img "week from Monday, Jan 17, 2022, open: 171.51, high: 172.54, low: 162.30, close: 162.41. AAPL." [ref=f11e73]'
+                          - 'img "week from Monday, Jan 24, 2022, open: 160.02, high: 170.35, low: 154.70, close: 170.33. AAPL." [ref=f11e74]'
+                          - 'img "week from Monday, Jan 31, 2022, open: 170.16, high: 176.24, low: 169.51, close: 172.39. AAPL." [ref=f11e75]'
+                          - 'img "week from Monday, Feb 7, 2022, open: 172.86, high: 176.65, low: 168.04, close: 168.64. AAPL." [ref=f11e76]'
+                          - 'img "week from Monday, Feb 14, 2022, open: 167.37, high: 173.34, low: 166.19, close: 167.30. AAPL." [ref=f11e77]'
+                          - 'img "week from Monday, Feb 21, 2022, open: 164.98, high: 166.69, low: 152.00, close: 164.85. AAPL." [ref=f11e78]'
+                          - 'img "week from Monday, Feb 28, 2022, open: 163.06, high: 168.91, low: 161.97, close: 163.17. AAPL." [ref=f11e79]'
+                          - 'img "week from Monday, Mar 7, 2022, open: 163.36, high: 165.02, low: 154.50, close: 154.73. AAPL." [ref=f11e80]'
+                          - 'img "week from Monday, Mar 14, 2022, open: 151.45, high: 164.48, low: 150.10, close: 163.98. AAPL." [ref=f11e81]'
+                          - 'img "week from Monday, Mar 21, 2022, open: 163.51, high: 175.28, low: 163.01, close: 174.72. AAPL." [ref=f11e82]'
+                          - 'img "week from Monday, Mar 28, 2022, open: 172.17, high: 179.61, low: 171.94, close: 174.31. AAPL." [ref=f11e83]'
+                          - 'img "week from Monday, Apr 4, 2022, open: 174.57, high: 178.49, low: 169.20, close: 170.09. AAPL." [ref=f11e84]'
+                          - 'img "week from Monday, Apr 11, 2022, open: 168.71, high: 171.27, low: 165.04, close: 165.29. AAPL." [ref=f11e85]'
+                          - 'img "week from Monday, Apr 18, 2022, open: 163.92, high: 171.53, low: 161.50, close: 161.79. AAPL." [ref=f11e86]'
+                          - 'img "week from Monday, Apr 25, 2022, open: 161.12, high: 166.20, low: 155.38, close: 157.65. AAPL." [ref=f11e87]'
+                          - 'img "week from Monday, May 2, 2022, open: 156.71, high: 166.48, low: 153.27, close: 157.28. AAPL." [ref=f11e88]'
+                          - 'img "week from Monday, May 9, 2022, open: 154.93, high: 156.74, low: 138.80, close: 147.11. AAPL." [ref=f11e89]'
+                        - region "Navigator 1, series 2 of 2 with 183 data points. Y axis, navigator-y-axis. X axis, navigator-x-axis." [ref=f11e92]:
+                          - img "Tuesday, May 26, 01:30 PM, 79.96. Navigator 1." [ref=f11e93]
+                          - img "Saturday, May 30, 2020, 79.50. Navigator 1." [ref=f11e94]
+                          - img "Wednesday, Jun 3, 2020, 80.48. Navigator 1." [ref=f11e95]
+                          - img "Sunday, Jun 7, 2020, 81.70. Navigator 1." [ref=f11e96]
+                          - img "Thursday, Jun 11, 2020, 85.88. Navigator 1." [ref=f11e97]
+                          - img "Monday, Jun 15, 2020, 85.59. Navigator 1." [ref=f11e98]
+                          - img "Friday, Jun 19, 2020, 88.43. Navigator 1." [ref=f11e99]
+                          - img "Tuesday, Jun 23, 2020, 90.03. Navigator 1." [ref=f11e100]
+                          - img "Saturday, Jun 27, 2020, 90.64. Navigator 1." [ref=f11e101]
+                          - img "Wednesday, Jul 1, 2020, 90.39. Navigator 1." [ref=f11e102]
+                          - img "Sunday, Jul 5, 2020, 92.50. Navigator 1." [ref=f11e103]
+                          - img "Thursday, Jul 9, 2020, 94.91. Navigator 1." [ref=f11e104]
+                          - img "Monday, Jul 13, 2020, 96.05. Navigator 1." [ref=f11e105]
+                          - img "Friday, Jul 17, 2020, 97.51. Navigator 1." [ref=f11e106]
+                          - img "Tuesday, Jul 21, 2020, 97.43. Navigator 1." [ref=f11e107]
+                          - img "Saturday, Jul 25, 2020, 94.00. Navigator 1." [ref=f11e108]
+                          - img "Wednesday, Jul 29, 2020, 94.01. Navigator 1." [ref=f11e109]
+                          - img "Sunday, Aug 2, 2020, 105.55. Navigator 1." [ref=f11e110]
+                          - img "Thursday, Aug 6, 2020, 110.53. Navigator 1." [ref=f11e111]
+                          - img "Monday, Aug 10, 2020, 112.29. Navigator 1." [ref=f11e112]
+                          - img "Friday, Aug 14, 2020, 113.25. Navigator 1." [ref=f11e113]
+                          - img "Tuesday, Aug 18, 2020, 115.46. Navigator 1." [ref=f11e114]
+                          - img "Saturday, Aug 22, 2020, 117.51. Navigator 1." [ref=f11e115]
+                          - img "Wednesday, Aug 26, 2020, 126.68. Navigator 1." [ref=f11e116]
+                          - img "Sunday, Aug 30, 2020, 126.80. Navigator 1." [ref=f11e117]
+                          - img "Thursday, Sep 3, 2020, 129.33. Navigator 1." [ref=f11e118]
+                          - img "Monday, Sep 7, 2020, 113.95. Navigator 1." [ref=f11e119]
+                          - img "Friday, Sep 11, 2020, 117.40. Navigator 1." [ref=f11e120]
+                          - img "Tuesday, Sep 15, 2020, 116.09. Navigator 1." [ref=f11e121]
+                          - img "Saturday, Sep 19, 2020, 110.06. Navigator 1." [ref=f11e122]
+                          - img "Wednesday, Sep 23, 2020, 108.50. Navigator 1." [ref=f11e123]
+                          - img "Sunday, Sep 27, 2020, 111.72. Navigator 1." [ref=f11e124]
+                          - img "Thursday, Oct 1, 2020, 114.72. Navigator 1." [ref=f11e125]
+                          - img "Monday, Oct 5, 2020, 114.81. Navigator 1." [ref=f11e126]
+                          - img "Friday, Oct 9, 2020, 115.38. Navigator 1." [ref=f11e127]
+                          - img "Tuesday, Oct 13, 2020, 122.11. Navigator 1." [ref=f11e128]
+                          - img "Saturday, Oct 17, 2020, 120.00. Navigator 1." [ref=f11e129]
+                          - img "Wednesday, Oct 21, 2020, 117.57. Navigator 1." [ref=f11e130]
+                          - img "Sunday, Oct 25, 2020, 115.20. Navigator 1." [ref=f11e131]
+                          - img "Thursday, Oct 29, 2020, 113.49. Navigator 1." [ref=f11e132]
+                          - img "Monday, Nov 2, 2020, 109.39. Navigator 1." [ref=f11e133]
+                          - img "Friday, Nov 6, 2020, 116.80. Navigator 1." [ref=f11e134]
+                          - img "Tuesday, Nov 10, 2020, 117.75. Navigator 1." [ref=f11e135]
+                          - img "Saturday, Nov 14, 2020, 119.53. Navigator 1." [ref=f11e136]
+                          - img "Wednesday, Nov 18, 2020, 118.67. Navigator 1." [ref=f11e137]
+                          - img "Sunday, Nov 22, 2020, 117.91. Navigator 1." [ref=f11e138]
+                          - img "Thursday, Nov 26, 2020, 115.34. Navigator 1." [ref=f11e139]
+                          - img "Monday, Nov 30, 2020, 118.99. Navigator 1." [ref=f11e140]
+                          - img "Friday, Dec 4, 2020, 122.71. Navigator 1." [ref=f11e141]
+                          - img "Tuesday, Dec 8, 2020, 123.74. Navigator 1." [ref=f11e142]
+                          - img "Saturday, Dec 12, 2020, 121.47. Navigator 1." [ref=f11e143]
+                          - img "Wednesday, Dec 16, 2020, 125.81. Navigator 1." [ref=f11e144]
+                          - img "Sunday, Dec 20, 2020, 126.99. Navigator 1." [ref=f11e145]
+                          - img "Thursday, Dec 24, 2020, 131.70. Navigator 1." [ref=f11e146]
+                          - img "Monday, Dec 28, 2020, 136.02. Navigator 1." [ref=f11e147]
+                          - img "Friday, Jan 1, 2021, 134.83. Navigator 1." [ref=f11e148]
+                          - img "Tuesday, Jan 5, 2021, 130.04. Navigator 1." [ref=f11e149]
+                          - img "Saturday, Jan 9, 2021, 130.40. Navigator 1." [ref=f11e150]
+                          - img "Wednesday, Jan 13, 2021, 129.31. Navigator 1." [ref=f11e151]
+                          - img "Sunday, Jan 17, 2021, 128.78. Navigator 1." [ref=f11e152]
+                          - img "Thursday, Jan 21, 2021, 131.63. Navigator 1." [ref=f11e153]
+                          - img "Monday, Jan 25, 2021, 143.34. Navigator 1." [ref=f11e154]
+                          - img "Friday, Jan 29, 2021, 139.59. Navigator 1." [ref=f11e155]
+                          - img "Tuesday, Feb 2, 2021, 135.08. Navigator 1." [ref=f11e156]
+                          - img "Saturday, Feb 6, 2021, 136.83. Navigator 1." [ref=f11e157]
+                          - img "Wednesday, Feb 10, 2021, 136.26. Navigator 1." [ref=f11e158]
+                          - img "Sunday, Feb 14, 2021, 134.35. Navigator 1." [ref=f11e159]
+                          - img "Thursday, Feb 18, 2021, 131.55. Navigator 1." [ref=f11e160]
+                          - img "Monday, Feb 22, 2021, 125.89. Navigator 1." [ref=f11e161]
+                          - img "Friday, Feb 26, 2021, 124.07. Navigator 1." [ref=f11e162]
+                          - img "Tuesday, Mar 2, 2021, 125.66. Navigator 1." [ref=f11e163]
+                          - img "Saturday, Mar 6, 2021, 121.37. Navigator 1." [ref=f11e164]
+                          - img "Wednesday, Mar 10, 2021, 121.05. Navigator 1." [ref=f11e165]
+                          - img "Sunday, Mar 14, 2021, 120.91. Navigator 1." [ref=f11e166]
+                          - img "Thursday, Mar 18, 2021, 123.13. Navigator 1." [ref=f11e167]
+                          - img "Monday, Mar 22, 2021, 121.83. Navigator 1." [ref=f11e168]
+                          - img "Friday, Mar 26, 2021, 120.90. Navigator 1." [ref=f11e169]
+                          - img "Tuesday, Mar 30, 2021, 121.14. Navigator 1." [ref=f11e170]
+                          - img "Saturday, Apr 3, 2021, 123.66. Navigator 1." [ref=f11e171]
+                          - img "Wednesday, Apr 7, 2021, 126.29. Navigator 1." [ref=f11e172]
+                          - img "Sunday, Apr 11, 2021, 131.16. Navigator 1." [ref=f11e173]
+                          - img "Thursday, Apr 15, 2021, 133.88. Navigator 1." [ref=f11e174]
+                          - img "Monday, Apr 19, 2021, 134.27. Navigator 1." [ref=f11e175]
+                          - img "Friday, Apr 23, 2021, 132.52. Navigator 1." [ref=f11e176]
+                          - img "Tuesday, Apr 27, 2021, 134.72. Navigator 1." [ref=f11e177]
+                          - img "Saturday, May 1, 2021, 134.13. Navigator 1." [ref=f11e178]
+                          - img "Wednesday, May 5, 2021, 130.08. Navigator 1." [ref=f11e179]
+                          - img "Sunday, May 9, 2021, 130.13. Navigator 1." [ref=f11e180]
+                          - img "Thursday, May 13, 2021, 124.43. Navigator 1." [ref=f11e181]
+                          - img "Monday, May 17, 2021, 126.69. Navigator 1." [ref=f11e182]
+                          - img "Friday, May 21, 2021, 125.40. Navigator 1." [ref=f11e183]
+                          - img "Tuesday, May 25, 2021, 126.93. Navigator 1." [ref=f11e184]
+                          - img "Saturday, May 29, 2021, 126.01. Navigator 1." [ref=f11e185]
+                          - img "Wednesday, Jun 2, 2021, 124.68. Navigator 1." [ref=f11e186]
+                          - img "Sunday, Jun 6, 2021, 125.12. Navigator 1." [ref=f11e187]
+                          - img "Thursday, Jun 10, 2021, 126.84. Navigator 1." [ref=f11e188]
+                          - img "Monday, Jun 14, 2021, 128.88. Navigator 1." [ref=f11e189]
+                          - img "Friday, Jun 18, 2021, 130.29. Navigator 1." [ref=f11e190]
+                          - img "Tuesday, Jun 22, 2021, 132.07. Navigator 1." [ref=f11e191]
+                          - img "Saturday, Jun 26, 2021, 133.96. Navigator 1." [ref=f11e192]
+                          - img "Wednesday, Jun 30, 2021, 135.25. Navigator 1." [ref=f11e193]
+                          - img "Sunday, Jul 4, 2021, 137.90. Navigator 1." [ref=f11e194]
+                          - img "Thursday, Jul 8, 2021, 141.99. Navigator 1." [ref=f11e195]
+                          - img "Monday, Jul 12, 2021, 145.12. Navigator 1." [ref=f11e196]
+                          - img "Friday, Jul 16, 2021, 148.60. Navigator 1." [ref=f11e197]
+                          - img "Tuesday, Jul 20, 2021, 144.25. Navigator 1." [ref=f11e198]
+                          - img "Saturday, Jul 24, 2021, 146.75. Navigator 1." [ref=f11e199]
+                          - img "Wednesday, Jul 28, 2021, 146.72. Navigator 1." [ref=f11e200]
+                          - img "Sunday, Aug 1, 2021, 145.37. Navigator 1." [ref=f11e201]
+                          - img "Thursday, Aug 5, 2021, 146.60. Navigator 1." [ref=f11e202]
+                          - img "Monday, Aug 9, 2021, 146.32. Navigator 1." [ref=f11e203]
+                          - img "Friday, Aug 13, 2021, 147.07. Navigator 1." [ref=f11e204]
+                          - img "Tuesday, Aug 17, 2021, 149.52. Navigator 1." [ref=f11e205]
+                          - img "Saturday, Aug 21, 2021, 146.24. Navigator 1." [ref=f11e206]
+                          - img "Wednesday, Aug 25, 2021, 148.98. Navigator 1." [ref=f11e207]
+                          - img "Sunday, Aug 29, 2021, 148.24. Navigator 1." [ref=f11e208]
+                          - img "Thursday, Sep 2, 2021, 153.28. Navigator 1." [ref=f11e209]
+                          - img "Monday, Sep 6, 2021, 154.97. Navigator 1." [ref=f11e210]
+                          - img "Friday, Sep 10, 2021, 155.82. Navigator 1." [ref=f11e211]
+                          - img "Tuesday, Sep 14, 2021, 149.85. Navigator 1." [ref=f11e212]
+                          - img "Saturday, Sep 18, 2021, 148.63. Navigator 1." [ref=f11e213]
+                          - img "Wednesday, Sep 22, 2021, 144.71. Navigator 1." [ref=f11e214]
+                          - img "Sunday, Sep 26, 2021, 145.57. Navigator 1." [ref=f11e215]
+                          - img "Thursday, Sep 30, 2021, 142.82. Navigator 1." [ref=f11e216]
+                          - img "Monday, Oct 4, 2021, 140.63. Navigator 1." [ref=f11e217]
+                          - img "Friday, Oct 8, 2021, 142.19. Navigator 1." [ref=f11e218]
+                          - img "Tuesday, Oct 12, 2021, 142.25. Navigator 1." [ref=f11e219]
+                          - img "Saturday, Oct 16, 2021, 142.94. Navigator 1." [ref=f11e220]
+                          - img "Wednesday, Oct 20, 2021, 146.99. Navigator 1." [ref=f11e221]
+                          - img "Sunday, Oct 24, 2021, 149.19. Navigator 1." [ref=f11e222]
+                          - img "Thursday, Oct 28, 2021, 148.93. Navigator 1." [ref=f11e223]
+                          - img "Monday, Nov 1, 2021, 148.83. Navigator 1." [ref=f11e224]
+                          - img "Friday, Nov 5, 2021, 151.29. Navigator 1." [ref=f11e225]
+                          - img "Tuesday, Nov 9, 2021, 150.54. Navigator 1." [ref=f11e226]
+                          - img "Saturday, Nov 13, 2021, 148.70. Navigator 1." [ref=f11e227]
+                          - img "Wednesday, Nov 17, 2021, 151.26. Navigator 1." [ref=f11e228]
+                          - img "Sunday, Nov 21, 2021, 159.67. Navigator 1." [ref=f11e229]
+                          - img "Thursday, Nov 25, 2021, 160.48. Navigator 1." [ref=f11e230]
+                          - img "Monday, Nov 29, 2021, 159.68. Navigator 1." [ref=f11e231]
+                          - img "Friday, Dec 3, 2021, 163.41. Navigator 1." [ref=f11e232]
+                          - img "Tuesday, Dec 7, 2021, 168.50. Navigator 1." [ref=f11e233]
+                          - img "Saturday, Dec 11, 2021, 175.06. Navigator 1." [ref=f11e234]
+                          - img "Wednesday, Dec 15, 2021, 177.69. Navigator 1." [ref=f11e235]
+                          - img "Sunday, Dec 19, 2021, 169.11. Navigator 1." [ref=f11e236]
+                          - img "Thursday, Dec 23, 2021, 173.48. Navigator 1." [ref=f11e237]
+                          - img "Monday, Dec 27, 2021, 178.63. Navigator 1." [ref=f11e238]
+                          - img "Friday, Dec 31, 2021, 178.96. Navigator 1." [ref=f11e239]
+                          - img "Tuesday, Jan 4, 2022, 180.02. Navigator 1." [ref=f11e240]
+                          - img "Saturday, Jan 8, 2022, 172.80. Navigator 1." [ref=f11e241]
+                          - img "Wednesday, Jan 12, 2022, 173.33. Navigator 1." [ref=f11e242]
+                          - img "Sunday, Jan 16, 2022, 171.34. Navigator 1." [ref=f11e243]
+                          - img "Thursday, Jan 20, 2022, 168.23. Navigator 1." [ref=f11e244]
+                          - img "Monday, Jan 24, 2022, 159.50. Navigator 1." [ref=f11e245]
+                          - img "Friday, Jan 28, 2022, 163.89. Navigator 1." [ref=f11e246]
+                          - img "Tuesday, Feb 1, 2022, 172.97. Navigator 1." [ref=f11e247]
+                          - img "Saturday, Feb 5, 2022, 173.08. Navigator 1." [ref=f11e248]
+                          - img "Wednesday, Feb 9, 2022, 173.70. Navigator 1." [ref=f11e249]
+                          - img "Sunday, Feb 13, 2022, 169.85. Navigator 1." [ref=f11e250]
+                          - img "Thursday, Feb 17, 2022, 170.92. Navigator 1." [ref=f11e251]
+                          - img "Monday, Feb 21, 2022, 164.98. Navigator 1." [ref=f11e252]
+                          - img "Friday, Feb 25, 2022, 160.65. Navigator 1." [ref=f11e253]
+                          - img "Tuesday, Mar 1, 2022, 164.05. Navigator 1." [ref=f11e254]
+                          - img "Saturday, Mar 5, 2022, 166.48. Navigator 1." [ref=f11e255]
+                          - img "Wednesday, Mar 9, 2022, 160.97. Navigator 1." [ref=f11e256]
+                          - img "Sunday, Mar 13, 2022, 155.19. Navigator 1." [ref=f11e257]
+                          - img "Thursday, Mar 17, 2022, 156.77. Navigator 1." [ref=f11e258]
+                          - img "Monday, Mar 21, 2022, 164.51. Navigator 1." [ref=f11e259]
+                          - img "Friday, Mar 25, 2022, 170.98. Navigator 1." [ref=f11e260]
+                          - img "Tuesday, Mar 29, 2022, 175.80. Navigator 1." [ref=f11e261]
+                          - img "Saturday, Apr 2, 2022, 175.94. Navigator 1." [ref=f11e262]
+                          - img "Wednesday, Apr 6, 2022, 173.90. Navigator 1." [ref=f11e263]
+                          - img "Sunday, Apr 10, 2022, 170.25. Navigator 1." [ref=f11e264]
+                          - img "Thursday, Apr 14, 2022, 168.68. Navigator 1." [ref=f11e265]
+                          - img "Monday, Apr 18, 2022, 164.47. Navigator 1." [ref=f11e266]
+                          - img "Friday, Apr 22, 2022, 168.04. Navigator 1." [ref=f11e267]
+                          - img "Tuesday, Apr 26, 2022, 159.76. Navigator 1." [ref=f11e268]
+                          - img "Saturday, Apr 30, 2022, 160.55. Navigator 1." [ref=f11e269]
+                          - img "Wednesday, May 4, 2022, 159.60. Navigator 1." [ref=f11e270]
+                          - img "Sunday, May 8, 2022, 155.47. Navigator 1." [ref=f11e271]
+                          - img "Thursday, May 12, 2022, 149.10. Navigator 1." [ref=f11e272]
+                          - img "Monday, May 16, 2022, 147.21. Navigator 1." [ref=f11e273]
+                          - img "Friday, May 20, 2022, 141.94. Navigator 1." [ref=f11e274]
+                          - img "Tuesday, May 24, 02:11:11 PM, 139.30. Navigator 1." [ref=f11e275]
+                      - generic [ref=f11e280] [cursor=pointer]: Zoom ▾
+                      - generic [ref=f11e281]:
+                        - generic [ref=f11e282]: Jul 2021
+                        - generic [ref=f11e283]: Jan 2022
+                      - generic [ref=f11e285]: "2022"
+                      - generic [ref=f11e286]:
+                        - generic [ref=f11e287]: "100"
+                        - generic [ref=f11e288]: "150"
+                    - generic:
+                      - region "Axis zoom":
+                        - slider "Start, percent": "37"
+                        - slider "End, percent": "98"
+                  - generic [ref=f11e297]: End of interactive chart.
+              - link "Awesome Oscillator" [ref=e341] [cursor=pointer]:
+                - /url: https://www.highcharts.com/demo/stock/all-indicators/
+                - heading "Awesome Oscillator" [level=3] [ref=e342]
+        - generic [ref=e344]:
+          - heading "Highcharts Stock Features" [level=2] [ref=e345]
+          - generic [ref=e348]:
+            - figure [ref=e350]
+            - generic [ref=e351]:
+              - generic [ref=e352]:
+                - generic [ref=e354]:
+                  - img "Stars02" [ref=e358]
+                  - generic [ref=e360]: New
+                - heading "Supercharge your Stock Charts with Morningstar Data" [level=3] [ref=e361]
+              - paragraph [ref=e363]: Integrate Morningstar’s trusted data with Highcharts using our pre-built data connector. No development headaches or security concerns. Just connect and go.
+              - link "Connect to Morningstar Data" [ref=e365] [cursor=pointer]:
+                - /url: /products/morningstar-data/
+          - generic [ref=e367]:
+            - generic [ref=e369]:
+              - figure [ref=e372]
+              - generic [ref=e374]:
+                - heading "40+ Tech indicators" [level=3] [ref=e375]
+                - paragraph [ref=e376]:
+                  - text: Including SMA, MACD, CCI, RSI, Stochastic, Bollinger Bands, Pivot Points, PSAR, and Ichimoku Kinko Hyo. Check out the
+                  - link "demo" [ref=e377] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/demo/stock/all-indicators/
+                  - text: .
+            - generic [ref=e379]:
+              - figure [ref=e382]
+              - generic [ref=e384]:
+                - heading "Data Grouping" [level=3] [ref=e385]
+                - paragraph [ref=e386]:
+                  - text: Group data into optional groups like days, weeks and months with
+                  - link "Highcharts Stocks’ blazingly-fast data grouping feature" [ref=e387] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/docs/stock/data-grouping/
+                  - text: .
+            - generic [ref=e389]:
+              - figure [ref=e392]
+              - generic [ref=e394]:
+                - heading "Navigation for Finance" [level=3] [ref=e395]
+                - paragraph [ref=e396]:
+                  - text: Includes
+                  - link "small navigator series" [ref=e397] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/docs/stock/navigator/
+                  - text: ","
+                  - link "preset date ranges" [ref=e398] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/docs/stock/range-selector/
+                  - text: ", date picker,"
+                  - link "adjustable panes" [ref=e399] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/docs/stock/axis-resizer
+                  - text: ", scrolling and panning."
+            - generic [ref=e401]:
+              - figure [ref=e404]
+              - generic [ref=e406]:
+                - heading "Secure" [level=3] [ref=e407]
+                - paragraph [ref=e408]: Use Highcharts Stock on your intranet or password protected websites without worrying about anyone siphoning your data.
+            - generic [ref=e410]:
+              - figure [ref=e413]
+              - generic [ref=e415]:
+                - heading "Stock Tools" [level=3] [ref=e416]
+                - paragraph [ref=e417]:
+                  - text: Analysts and end-users can
+                  - link "annotate and apply statistical calculations" [ref=e418] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/docs/stock/stock-tools/
+                  - text: on any data-set without the aid of developers.
+            - generic [ref=e420]:
+              - figure [ref=e423]
+              - generic [ref=e425]:
+                - heading "Includes Highcharts Core" [level=3] [ref=e426]
+                - paragraph [ref=e427]:
+                  - text: The
+                  - link "Highcharts Core" [ref=e428] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/products/highcharts/
+                  - text: library is also included, which provides an additional 30 different chart types.
+            - generic [ref=e430]:
+              - figure [ref=e433]
+              - generic [ref=e435]:
+                - heading "Pivot Points" [level=3] [ref=e436]
+                - paragraph [ref=e437]:
+                  - text: Visualize the momentum and trend of your data with
+                  - link "pivot point indicators" [ref=e438] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/demo/stock/macd-pivot-points/
+                  - text: .
+            - generic [ref=e440]:
+              - figure [ref=e443]
+              - generic [ref=e445]:
+                - heading "Cumulative Sum" [level=3] [ref=e446]
+                - paragraph [ref=e447]:
+                  - text: The
+                  - link "Cumulative Sum tool" [ref=e448] [cursor=pointer]:
+                    - /url: https://www.highcharts.com/docs/stock/cumulative-sum/
+                  - text: sums all the previous values with the current value in a visible range.
+        - generic [ref=e453]:
+          - figure [ref=e455]
+          - generic [ref=e456]:
+            - heading "Main Highcharts Features" [level=2] [ref=e458]
+            - generic [ref=e463]:
+              - group [ref=e464]:
+                - generic "Works with your stack" [ref=e465] [cursor=pointer]
+              - group [ref=e466]:
+                - generic "TypeScript" [ref=e467] [cursor=pointer]
+              - group [ref=e468]:
+                - generic "Dynamic and Customizable" [ref=e469] [cursor=pointer]
+              - group [ref=e470]:
+                - generic "Responsive" [ref=e471] [cursor=pointer]
+              - group [ref=e472]:
+                - generic "Multi-Touch Gesture Support" [ref=e473] [cursor=pointer]
+              - group [ref=e474]:
+                - generic "Annotations" [ref=e475] [cursor=pointer]
+              - group [ref=e476]:
+                - generic "Accessibility and Sonification" [ref=e477] [cursor=pointer]
+              - group [ref=e478]:
+                - generic "Data Processing in the Browser" [ref=e479] [cursor=pointer]
+              - group [ref=e480]:
+                - generic "Big-Data Ready" [ref=e481] [cursor=pointer]
+              - group [ref=e482]:
+                - generic "Export & Print" [ref=e483] [cursor=pointer]
+              - group [ref=e484]:
+                - generic "Debugger" [ref=e485] [cursor=pointer]
+              - group [ref=e486]:
+                - generic "Source Available" [ref=e487] [cursor=pointer]
+        - generic [ref=e490]:
+          - generic [ref=e493]:
+            - generic [ref=e494]:
+              - heading "Join Our Vibrant Community" [level=2] [ref=e495]
+              - paragraph [ref=e496]:
+                - text: The most significant developer community of any premium charting tool on
+                - link "GitHub" [ref=e497] [cursor=pointer]:
+                  - /url: https://github.com/highcharts/highcharts
+                - text: ","
+                - link "StackOverflow" [ref=e498] [cursor=pointer]:
+                  - /url: https://stackoverflow.com/tags/highcharts/
+                - text: and
+                - link "Highcharts’ Forums" [ref=e499] [cursor=pointer]:
+                  - /url: https://www.highcharts.com/forum/
+                - text: ", is eager to offer additional assistance, platform-specific implementation advice and inspiration when you need it."
+            - link "Join the community" [ref=e502] [cursor=pointer]:
+              - /url: /support/
+          - generic [ref=e505]:
+            - generic [ref=e506]:
+              - heading "Check out our documentation" [level=2] [ref=e507]
+              - paragraph [ref=e508]: Our customers praise our documentation as easy to follow, extensive and well organized. Filled with helpful examples, our API reference will have you customizing your data visualizations in no time and make maintaining them a breeze.
+            - link "Check out the docs" [ref=e511] [cursor=pointer]:
+              - /url: /docs/index/
+        - generic [ref=e513]:
+          - heading "Robustify Highcharts" [level=2] [ref=e514]
+          - generic [ref=e516]:
+            - button "Clickable card - press Enter to navigate" [ref=e517] [cursor=pointer]:
+              - generic [ref=e518]:
+                - generic [ref=e519]:
+                  - paragraph [ref=e521]: additional product
+                  - generic [ref=e522]:
+                    - heading "Highcharts Grid" [level=3] [ref=e524]
+                    - paragraph [ref=e525]: Essential tools for creating, editing and managing JavaScript data tables, all built to meet today’s web standards.
+                - img [ref=e530]
+            - button "Clickable card - press Enter to navigate" [ref=e531] [cursor=pointer]:
+              - generic [ref=e532]:
+                - generic [ref=e533]:
+                  - paragraph [ref=e535]: additional product
+                  - generic [ref=e536]:
+                    - heading "Highcharts Maps" [level=3] [ref=e538]
+                    - paragraph [ref=e539]: Create stock or general timeline charts for any web and mobile project.
+                - img [ref=e544]
+            - button "Clickable card - press Enter to navigate" [ref=e545] [cursor=pointer]:
+              - generic [ref=e546]:
+                - generic [ref=e547]:
+                  - paragraph [ref=e549]: additional product
+                  - generic [ref=e550]:
+                    - heading "Highcharts Gantt" [level=3] [ref=e552]
+                    - paragraph [ref=e553]: Create interactive charts for allocating and displaying tasks, events, and resources along a timeline.
+                - img [ref=e558]
+            - button "Clickable card - press Enter to navigate" [ref=e559] [cursor=pointer]:
+              - generic [ref=e560]:
+                - generic [ref=e561]:
+                  - paragraph [ref=e563]: additional product
+                  - generic [ref=e564]:
+                    - heading "Highcharts Dashboards" [level=3] [ref=e566]
+                    - paragraph [ref=e567]: Development library pre-loaded with time-saving features that will save you hours of development time on your dashboard projects.
+                - img [ref=e572]
+            - button "Clickable card - press Enter to navigate" [ref=e573] [cursor=pointer]:
+              - generic [ref=e574]:
+                - generic [ref=e575]:
+                  - paragraph [ref=e577]: additional product
+                  - generic [ref=e578]:
+                    - heading "Highcharts Editor" [level=3] [ref=e580]
+                    - paragraph [ref=e581]: Enable less techy developers to create interactive charts on web and mobile platforms.
+                - img [ref=e586]
+            - button "Clickable card - press Enter to navigate" [ref=e587] [cursor=pointer]:
+              - generic [ref=e588]:
+                - generic [ref=e589]:
+                  - paragraph [ref=e591]: support
+                  - generic [ref=e592]:
+                    - heading "Highcharts Advantage+" [level=3] [ref=e594]
+                    - paragraph [ref=e595]: Highcharts Advantage+ gives you access to the resources and expertise you need to make your Highcharts implementation fast and frustration free.
+                - img [ref=e600]
+    - contentinfo [ref=e602]:
+      - generic [ref=e603]:
+        - generic [ref=e604]:
+          - generic [ref=e605]:
+            - link "Highcharts" [ref=e606] [cursor=pointer]:
+              - /url: /
+              - img "Highcharts" [ref=e607]
+            - paragraph [ref=e630]: We make it easy for developers to create charts and dashboards for web and mobile platforms.
+            - button "npm install highcharts" [ref=e631] [cursor=pointer]:
+              - generic [ref=e632]:
+                - text: npm install highcharts
+                - img [ref=e633]
+          - button "Meet the team behind the charts" [ref=e635] [cursor=pointer]:
+            - img [ref=e636]
+            - paragraph [ref=e638]: Meet the team behind the charts
+          - generic [ref=e639]:
+            - generic [ref=e640]:
+              - heading "Stay in the Loop" [level=2] [ref=e641]:
+                - img [ref=e642]
+                - text: Stay in the Loop
+              - generic [ref=e644]:
+                - textbox "Email address" [ref=e645]
+                - button "Sign up" [ref=e646] [cursor=pointer]:
+                  - generic [ref=e647]: Sign up
+              - paragraph [ref=e648]:
+                - text: By signing up, you agree to the
+                - link "Privacy Policy" [ref=e649] [cursor=pointer]:
+                  - /url: /privacy/
+            - link "Discord / Total Join us +" [ref=e650] [cursor=pointer]:
+              - /url: https://discord.com/invite/xHxxcyyy6K
+              - heading "Discord / Total" [level=2] [ref=e651]:
+                - img [ref=e652]
+                - text: Discord
+                - generic [ref=e654]: / Total
+              - paragraph:
+                - generic [ref=e655]: Join us
+              - list [ref=e656]:
+                - listitem [ref=e657]: +
+        - generic [ref=e658]:
+          - generic [ref=e659]:
+            - text: Ways to get help
+            - paragraph [ref=e660]:
+              - text: We operate in CET
+              - text: Monday - Friday
+          - link "Ask tech and sales questions with Highcharts GPT" [ref=e661] [cursor=pointer]:
+            - /url: /chat/gpt/
+            - img [ref=e663]
+            - generic [ref=e665]:
+              - generic [ref=e666]: Ask tech and sales questions with
+              - generic [ref=e667]: Highcharts GPT
+          - link "Search answers on StackOverflow" [ref=e668] [cursor=pointer]:
+            - /url: https://stackoverflow.com/questions/tagged/highcharts
+            - img [ref=e670]
+            - generic [ref=e672]:
+              - generic [ref=e673]: Search answers on
+              - generic [ref=e674]: StackOverflow
+          - link "Report issues on GitHub" [ref=e675] [cursor=pointer]:
+            - /url: https://github.com/highcharts/highcharts/issues
+            - img [ref=e677]
+            - generic [ref=e679]:
+              - generic [ref=e680]: Report issues on
+              - generic [ref=e681]: GitHub
+          - link "Contact sales about Licensing Options" [ref=e682] [cursor=pointer]:
+            - /url: https://shop.highcharts.com/contact
+            - img [ref=e684]
+            - generic [ref=e686]:
+              - generic [ref=e687]: Contact sales about
+              - generic [ref=e688]: Licensing Options
+        - generic [ref=e689]:
+          - generic [ref=e690]:
+            - heading "Products" [level=2] [ref=e691]
+            - list [ref=e692]:
+              - listitem [ref=e693]:
+                - link "Core" [ref=e694] [cursor=pointer]:
+                  - /url: /products/highcharts/
+              - listitem [ref=e695]:
+                - link "Stock" [ref=e696] [cursor=pointer]:
+                  - /url: /products/stock/
+              - listitem [ref=e697]:
+                - link "Maps" [ref=e698] [cursor=pointer]:
+                  - /url: /products/maps/
+              - listitem [ref=e699]:
+                - link "Gantt" [ref=e700] [cursor=pointer]:
+                  - /url: /products/gantt/
+              - listitem [ref=e701]:
+                - link "Dashboards" [ref=e702] [cursor=pointer]:
+                  - /url: /products/dashboards/
+              - listitem [ref=e703]:
+                - link "Grid New" [ref=e704] [cursor=pointer]:
+                  - /url: /products/grid/
+                  - generic [ref=e705]: Grid
+                  - generic [ref=e706]: New
+          - generic [ref=e707]:
+            - heading "Integrations" [level=2] [ref=e708]
+            - list [ref=e709]:
+              - listitem [ref=e710]:
+                - link "React" [ref=e711] [cursor=pointer]:
+                  - /url: /integrations/react/
+              - listitem [ref=e712]:
+                - link "TypeScript" [ref=e713] [cursor=pointer]:
+                  - /url: /integrations/typescript/
+              - listitem [ref=e714]:
+                - link "Angular" [ref=e715] [cursor=pointer]:
+                  - /url: /integrations/angular/
+              - listitem [ref=e716]:
+                - link "Vue" [ref=e717] [cursor=pointer]:
+                  - /url: /integrations/vue/
+              - listitem [ref=e718]:
+                - link "JavaScript" [ref=e719] [cursor=pointer]:
+                  - /url: /integrations/javascript/
+              - listitem [ref=e720]:
+                - link "Flutter New" [ref=e721] [cursor=pointer]:
+                  - /url: /integrations/flutter/
+                  - generic [ref=e722]: Flutter
+                  - generic [ref=e723]: New
+              - listitem [ref=e724]:
+                - link "Node.js" [ref=e725] [cursor=pointer]:
+                  - /url: /integrations/node/
+              - listitem [ref=e726]:
+                - link "Python" [ref=e727] [cursor=pointer]:
+                  - /url: /integrations/python/
+              - listitem [ref=e728]:
+                - link "Svelte" [ref=e729] [cursor=pointer]:
+                  - /url: /integrations/svelte/
+          - generic [ref=e730]:
+            - heading "Documentation" [level=2] [ref=e731]
+            - list [ref=e732]:
+              - listitem [ref=e733]:
+                - link "Demos" [ref=e734] [cursor=pointer]:
+                  - /url: /demo
+              - listitem [ref=e735]:
+                - link "Docs" [ref=e736] [cursor=pointer]:
+                  - /url: /docs/index
+              - listitem [ref=e737]:
+                - link "API Reference" [ref=e738] [cursor=pointer]:
+                  - /url: https://api.highcharts.com/highcharts/
+              - listitem [ref=e739]:
+                - link "Roadmap" [ref=e740] [cursor=pointer]:
+                  - /url: /roadmap/
+              - listitem [ref=e741]:
+                - link "Changelog" [ref=e742] [cursor=pointer]:
+                  - /url: /changelog/
+          - generic [ref=e743]:
+            - heading "Support" [level=2] [ref=e744]
+            - list [ref=e745]:
+              - listitem [ref=e746]:
+                - link "Ask Highcharts GPT" [ref=e747] [cursor=pointer]:
+                  - /url: /chat/gpt/
+              - listitem [ref=e748]:
+                - link "Highcharts Forum" [ref=e749] [cursor=pointer]:
+                  - /url: /forum/
+              - listitem [ref=e750]:
+                - link "Customer Support Portal" [ref=e751] [cursor=pointer]:
+                  - /url: /support/
+              - listitem [ref=e752]:
+                - link "Highcharts for Python Support" [ref=e753] [cursor=pointer]:
+                  - /url: https://www.highchartspython.com/get-help
+              - listitem [ref=e754]:
+                - link "FAQ" [ref=e755] [cursor=pointer]:
+                  - /url: https://shop.highcharts.com/faq
+          - generic [ref=e756]:
+            - heading "Learning" [level=2] [ref=e757]
+            - list [ref=e758]:
+              - listitem [ref=e759]:
+                - link "Highcharts Academy" [ref=e760] [cursor=pointer]:
+                  - /url: /highcharts-academy/
+              - listitem [ref=e761]:
+                - link "Chart Chooser" [ref=e762] [cursor=pointer]:
+                  - /url: /chartchooser/
+              - listitem [ref=e763]:
+                - link "Educational License" [ref=e764] [cursor=pointer]:
+                  - /url: /education/
+              - listitem [ref=e765]:
+                - link "Accessibility" [ref=e766] [cursor=pointer]:
+                  - /url: /accessibility/
+              - listitem [ref=e767]:
+                - link "Inspiration" [ref=e768] [cursor=pointer]:
+                  - /url: /blog/inspirations/
+          - generic [ref=e769]:
+            - heading "Community" [level=2] [ref=e770]
+            - list [ref=e771]:
+              - listitem [ref=e772]:
+                - link "Highsoft Lab" [ref=e773] [cursor=pointer]:
+                  - /url: https://lab.highsoft.com/
+              - listitem [ref=e774]:
+                - link "Discord New" [ref=e775] [cursor=pointer]:
+                  - /url: /highcharts-discord/
+                  - generic [ref=e776]: Discord
+                  - generic [ref=e777]: New
+              - listitem [ref=e778]:
+                - link "Blog" [ref=e779] [cursor=pointer]:
+                  - /url: /blog/home/
+          - generic [ref=e780]:
+            - heading "About" [level=2] [ref=e781]
+            - list [ref=e782]:
+              - listitem [ref=e783]:
+                - link "Our Story" [ref=e784] [cursor=pointer]:
+                  - /url: /about/
+              - listitem [ref=e785]:
+                - link "Discover the Team" [ref=e786] [cursor=pointer]:
+                  - /url: /people/
+              - listitem [ref=e787]:
+                - link "Join the Team" [ref=e788] [cursor=pointer]:
+                  - /url: https://highsoft.teamtailor.com/
+              - listitem [ref=e789]:
+                - link "Contact Us" [ref=e790] [cursor=pointer]:
+                  - /url: /contact/
+          - generic [ref=e791]:
+            - heading "Data Connectors" [level=2] [ref=e792]
+            - list [ref=e793]:
+              - listitem [ref=e794]:
+                - link "Morningstar Data" [ref=e795] [cursor=pointer]:
+                  - /url: /products/morningstar-data/
+          - generic [ref=e796]:
+            - heading "Pro Services" [level=2] [ref=e797]
+            - list [ref=e798]:
+              - listitem [ref=e799]:
+                - link "Custom Projects" [ref=e800] [cursor=pointer]:
+                  - /url: /products/custom-projects/
+          - generic [ref=e801]:
+            - heading "Support Plans" [level=2] [ref=e802]
+            - list [ref=e803]:
+              - listitem [ref=e804]:
+                - link "Advantage" [ref=e805] [cursor=pointer]:
+                  - /url: /products/highcharts-advantage/
+              - listitem [ref=e806]:
+                - link "Advantage Plus" [ref=e807] [cursor=pointer]:
+                  - /url: /products/highcharts-advantage/
+          - generic [ref=e808]:
+            - heading "Tools" [level=2] [ref=e809]
+            - list [ref=e810]:
+              - listitem [ref=e811]:
+                - link "Figma Plugin" [ref=e812] [cursor=pointer]:
+                  - /url: https://www.figma.com/community/plugin/1369795683946720598/highcharts-core
+              - listitem [ref=e813]:
+                - link "Editor" [ref=e814] [cursor=pointer]:
+                  - /url: /products/highcharts-editor/
+              - listitem [ref=e815]:
+                - link "Highcharts GPT" [ref=e816] [cursor=pointer]:
+                  - /url: /chat/gpt/
+          - generic [ref=e817]:
+            - heading "Legal" [level=2] [ref=e818]
+            - list [ref=e819]:
+              - listitem [ref=e820]:
+                - link "Privacy Policy" [ref=e821] [cursor=pointer]:
+                  - /url: /privacy/
+              - listitem [ref=e822]:
+                - link "Fair Usage Policy" [ref=e823] [cursor=pointer]:
+                  - /url: /blog/fair-usage-policy-pdf
+              - listitem [ref=e824]:
+                - link "Standard License Agreement" [ref=e825] [cursor=pointer]:
+                  - /url: https://shop.highcharts.com/license
+              - listitem [ref=e826]:
+                - link "Code of Conduct" [ref=e827] [cursor=pointer]:
+                  - /url: /code-of-business-conduct-and-ethics
+              - listitem [ref=e828]:
+                - link "Due Diligence Transparency Act" [ref=e829] [cursor=pointer]:
+                  - /url: /aktsomhetsvurdering
+          - link [ref=e831] [cursor=pointer]:
+            - /url: https://businessnorway.com/made-in-norway
+            - img [ref=e832]
+        - generic [ref=e851]:
+          - generic [ref=e852]: © 2025 Highsoft. All rights reserved.
+          - generic [ref=e853]:
+            - link "Accessibility Statement" [ref=e854] [cursor=pointer]:
+              - /url: https://www.highcharts.com/blog/article/accessibility-statement/
+            - link "Sitemap" [ref=e855] [cursor=pointer]:
+              - /url: https://www.highcharts.com/sitemap.xml
+            - button "Cookie Preferences" [ref=e856] [cursor=pointer]
+            - button "Cookie Policy" [ref=e857] [cursor=pointer]
+          - list [ref=e858]:
+            - listitem [ref=e859]:
+              - link "StackOverlow" [ref=e860] [cursor=pointer]:
+                - /url: https://stackoverflow.com/questions/tagged/highcharts
+                - img [ref=e861]
+            - listitem [ref=e863]:
+              - link "GitHub" [ref=e864] [cursor=pointer]:
+                - /url: https://github.com/highcharts/highcharts
+                - img [ref=e865]
+            - listitem [ref=e867]:
+              - link "X" [ref=e868] [cursor=pointer]:
+                - /url: https://twitter.com/Highcharts
+                - img [ref=e869]
+            - listitem [ref=e871]:
+              - link "Facebook" [ref=e872] [cursor=pointer]:
+                - /url: https://www.facebook.com/Highcharts
+                - img [ref=e873]
+            - listitem [ref=e875]:
+              - link "Instagram" [ref=e876] [cursor=pointer]:
+                - /url: https://www.instagram.com/highsoftcompany/
+                - img [ref=e877]
+            - listitem [ref=e879]:
+              - link "LinkedIn" [ref=e880] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/highsoft
+                - img [ref=e881]
+            - listitem [ref=e883]:
+              - link "Discord" [ref=e884] [cursor=pointer]:
+                - /url: https://www.highcharts.com/highcharts-discord/
+                - img [ref=e885]
+            - listitem [ref=e887]:
+              - link "Youtube" [ref=e888] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCzxXofPTQ0DoT7uIy3Fxw7A
+                - img [ref=e889]
+  - iframe [ref=e891]:
+    
+```

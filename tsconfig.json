@@ -1,0 +1,105 @@
+{
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0", // Suppresses deprecation warnings for node10 moduleResolution
+    "module": "es2020", // Specifies the module code generation method
+    "target": "es2020", // Sets the JavaScript version to compile to
+    "outDir": "dist", // Redirects output structure to the 'dist' folder
+    "resolveJsonModule": true,
+    "strict": true, // Enables all strict type-checking options
+    "sourceMap": true, // Generates .map files for debugging
+    "strictNullChecks": true, // Ensures null and undefined are only assignable to themselves or any
+    "moduleResolution": "node", // Mimics Node.js module resolution mechanism
+    "importHelpers": true, // Reduces bundle size by using tslib helpers
+    "esModuleInterop": true, // Allows default imports from modules with no default export
+    "skipLibCheck": true, // Skips type checking of declaration files
+    "forceConsistentCasingInFileNames": true, // Ensures file names are case-consistent across imports
+    "noUnusedLocals": true, // Reports unused local variables
+    "noUnusedParameters": true, // Reports unused function parameters
+    "noFallthroughCasesInSwitch": true, // Prevents fall-through between switch cases
+    "strictBindCallApply": true, // Ensures proper argument types for bind, call, and apply methods
+    "strictFunctionTypes": true, // Ensures function parameter types are checked more strictly
+    "strictPropertyInitialization": true, // Ensures class properties are initialized properly in constructor
+    "baseUrl": ".", // Sets the base directory for resolving non-relative module names
+    "paths": {
+      " @utils/*": [
+        "utils/*"
+      ],
+      "@pages/*": [
+        "pages/*"
+      ],
+      "@testdata": [
+        "tests/testdata"
+      ],
+      "@config/*": [
+        "config/*"
+      ],
+      "@constants/*": [
+        "constants/*"
+      ],
+      "@types/*": [
+        "types/*"
+      ],
+      "@setup/*": [
+        "setup/*"
+      ],
+      "@pages_shared/*": [
+        "pages/shared/*"
+      ],
+      "@pages_Intl/*": [
+        "pages/international/*"
+      ],
+      "@pages_ohio/*": [
+        "pages/ohio/*"
+      ],
+      "@fixtures": [
+        "fixtures"
+      ],
+      "@fixtures/*": [
+        "fixtures/*"
+      ],
+      "@testData_intl/*": [
+        "tests/test-data/international/*"
+      ],
+      "@testData_ohio/*": [
+        "tests/test-data/ohio/*"
+      ],
+    },
+    "declaration": false, // Disables generation of .d.ts files (not needed for test project)
+    "downlevelIteration": true, // Enables support for ES6-style iteration in older targets
+    "experimentalDecorators": true, // Enables use of decorators in TypeScript
+    "noImplicitOverride": true, // Requires 'override' keyword when overriding base class methods
+    "noImplicitReturns": true, // Ensures all code paths in functions return a value
+    "typeRoots": [
+      "node_modules/@types"
+    ]
+  },
+  "include": [
+    "config/*.ts",
+    "constants/**/*.ts",
+    "setup/*.ts",
+    "fixtures/**/*.ts",
+    "config/**/*.ts",
+    "pages/**/*.ts",
+    "types/*.ts",
+    "tests/**/*.ts",
+    "utils/**/*.ts",
+    "playwright.config.ts",
+    "setup/login-helpers/**/*.ts",
+    "setup/setup-helpers/**/*.ts",
+    "constants/timeout-constants.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "build",
+    "allure-results",
+    "reports",
+    "downloads",
+    "docs",
+    "env",
+    "test-results",
+    "playwright.config.ts"
+  ]
+  
+}
+ 

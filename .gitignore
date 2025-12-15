@@ -1,0 +1,18 @@
+# Playwright
+node_modules/
+reports
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+ohioState.json
+
+# Environment files
+env/**/*.env.*
+
+# Allure reports
+allure-results/
+
+test-results/
+
+
+
